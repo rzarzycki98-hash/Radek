@@ -222,6 +222,24 @@ portfel £1001.60, 4 rozliczone zakłady (2 trafione), 4 otwarte, 7 z 8 zakład�
   zareaguje po 30 rozliczonych zakładach piłkarskich (jest 17, a 13 otwartych dojdzie w ciągu 10 dni); (b) `/diagnoza` –
   sprawdzić na historii, czy waga 0.6 w E0 poprawia wynik; (c) ograniczyć wagę modelu z góry (np. do 0.3).
 
+- **30.11 – poniedziałkowe sprawdzenie (rutyna):** 10 ostatnich aktualizacji GitHuba zielonych (nadal tylko ok. 2 na dobę
+  zamiast 6 – opóźnienia harmonogramu GitHuba, bez wpływu), 0 błędów agenta, kod bez zmian od 23.11 (testów nie puszczano).
+  Portfel £1016.34 (+£16.34; od 25.11 bez zmian, bo nic się nie rozliczyło), rozliczone 31 (48% trafionych; piłka 24
+  i +£20.41, NBA 7 i −£4.07), otwarte 14 – **wszystkie Under, 10 z Premier League**; 6 z nich rozegranych 28–29.11, czekają
+  na wynik. „Vs zamknięcie” −3.8% (piłka −4.6%); gotowość: nie (dzień 43/90, zakłady 31/200). Raport tygodnia 23–29.11
+  jeszcze nie powstał – pisze go pierwsza aktualizacja w poniedziałek (ostatnia była w niedzielę 22:43 UTC), ostatni jest
+  16–22.11. Over/Under piłka: 7 dni oceny 73/122 (pierwszy raz więcej Underów), zakłady 0/12; 30 dni oceny 224/205,
+  zakłady 1/25. Rozliczenia w porządku: nic nie czeka dłużej niż 2 dni, każdy rozliczony zakład ma ocenę po meczu,
+  2 zakłady NBA bez „vs zamknięcie” (`bez_porownania`, tak ma być); CLV z giełdy Betfair 20, ostatni kurs 5, średnia 4.
+  football-data: najnowsze wyniki 22–24.11 (weekend 28–29.11 jeszcze nie opublikowany – normalne w poniedziałek rano);
+  P1 ostatni 8.11, jedyny stary mecz bez wyniku nadal Estoril – Maritimo (8.11, bez zakładu, pewnie przełożony).
+  ESPN w tym tygodniu niczego nie rozliczył (nie było potrzeby). Zapytania o kursy: 35 na ostatni dzień miesiąca (od 1.12
+  nowe 500); „Zdrowie”: 8 z 42 przebiegów z problemem `odds` (28 i 29.11, chwilowe; ostatni bez błędu). ClubElo nadal
+  nie działa (timeout). Bez zmian w kodzie i zasadach. **Propozycja z 16.11 nadal czeka na Radka** (waga modelu 0.6 w E0
+  → prawie same Undery w Premier League, kursy gorsze niż zamknięcie): (a) zostawić – nauka zareaguje po 30 rozliczonych
+  zakładach piłkarskich (jest 24, 6 rozegranych czeka na wynik, więc pewnie w tym tygodniu); (b) `/diagnoza` na historii
+  dla wagi 0.6 w E0; (c) ograniczyć wagę modelu z góry (np. do 0.3).
+
 **Do sprawdzenia w najbliższych dniach:**
 
 0. **Nowe skille:** w poniedziałek 26.10 „Raport tygodnia” za 19–25.10 (karta na stronie Agent, `agent.json` → `weekly`);
