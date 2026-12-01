@@ -29826,8 +29826,12 @@
    "edge": 0.0323,
    "grade": "few",
    "added": "2026-11-23T00:56+00:00",
-   "status": "open",
-   "last_odds": 3.4
+   "status": "lost",
+   "last_odds": 3.4,
+   "score": "1:0",
+   "profit": -1.0,
+   "close_odds": 3.4,
+   "clv": -0.0065
   },
   {
    "id": "DNK|2026-11-29|Randers FC|Horsens|market|1x2",
@@ -29850,8 +29854,12 @@
    "edge": 0.0323,
    "grade": "few",
    "added": "2026-11-23T00:56+00:00",
-   "status": "open",
-   "last_odds": 3.4
+   "status": "lost",
+   "last_odds": 3.4,
+   "score": "1:0",
+   "profit": -1.0,
+   "close_odds": 3.4,
+   "clv": -0.0065
   },
   {
    "id": "DNK|2026-11-29|Lyngby|Viborg|model",
@@ -29874,8 +29882,11 @@
    "edge": 0.0344,
    "grade": null,
    "added": "2026-11-23T00:56+00:00",
-   "status": "open",
-   "last_odds": 2.5
+   "status": "lost",
+   "last_odds": 2.5,
+   "score": "2:4",
+   "profit": -1.0,
+   "close_odds": 2.5
   },
   {
    "id": "E0|2026-11-28|Leeds|Coventry|model|1x2",
@@ -30173,8 +30184,12 @@
    "edge": 0.1853,
    "grade": "no",
    "added": "2026-11-24T02:56+00:00",
-   "status": "open",
-   "last_odds": 4.5
+   "status": "lost",
+   "last_odds": 4.5,
+   "score": "2:2",
+   "profit": -1.0,
+   "close_odds": 4.5,
+   "clv": 0.0752
   },
   {
    "id": "BRA|2026-11-29|Coritiba|Flamengo RJ|market|1x2",
@@ -30197,8 +30212,12 @@
    "edge": 0.1853,
    "grade": "no",
    "added": "2026-11-24T02:56+00:00",
-   "status": "open",
-   "last_odds": 4.5
+   "status": "lost",
+   "last_odds": 4.5,
+   "score": "2:2",
+   "profit": -1.0,
+   "close_odds": 4.5,
+   "clv": 0.0752
   },
   {
    "id": "BRA|2026-11-29|Internacional|Bragantino|market",
@@ -30221,8 +30240,11 @@
    "edge": 0.0346,
    "grade": null,
    "added": "2026-11-24T02:56+00:00",
-   "status": "open",
-   "last_odds": 1.71
+   "status": "lost",
+   "last_odds": 1.71,
+   "score": "1:0",
+   "profit": -1.0,
+   "close_odds": 1.71
   },
   {
    "id": "JPN|2026-11-25|Avispa Fukuoka|Yokohama F. Marinos|market|1x2",
@@ -31000,8 +31022,11 @@
    "edge": 0.0324,
    "grade": null,
    "added": "2026-11-24T14:57+00:00",
-   "status": "open",
-   "last_odds": 2.5
+   "status": "lost",
+   "last_odds": 2.5,
+   "score": "1:2",
+   "profit": -1.0,
+   "close_odds": 2.5
   },
   {
    "id": "MEX|2026-11-26|Toluca|Atlas|model|1x2",
@@ -31642,8 +31667,12 @@
    "edge": 0.0439,
    "grade": "no",
    "added": "2026-11-25T14:32+00:00",
-   "status": "open",
-   "last_odds": 3.4
+   "status": "lost",
+   "last_odds": 3.4,
+   "score": "0:1",
+   "profit": -1.0,
+   "close_odds": 3.4,
+   "clv": -0.0203
   },
   {
    "id": "T1|2026-11-30|Goztep|Trabzonspor|market|1x2",
@@ -31666,8 +31695,12 @@
    "edge": 0.0439,
    "grade": "no",
    "added": "2026-11-25T14:32+00:00",
-   "status": "open",
-   "last_odds": 3.4
+   "status": "lost",
+   "last_odds": 3.4,
+   "score": "0:1",
+   "profit": -1.0,
+   "close_odds": 3.4,
+   "clv": -0.0203
   },
   {
    "id": "E0|2026-11-29|Brighton|Newcastle|model|1x2",
@@ -32006,8 +32039,12 @@
    "edge": 0.0325,
    "grade": "few",
    "added": "2026-11-26T00:29+00:00",
-   "status": "open",
-   "last_odds": 3.0
+   "status": "lost",
+   "last_odds": 3.0,
+   "score": "4:0",
+   "profit": -1.0,
+   "close_odds": 3.0,
+   "clv": -0.1113
   },
   {
    "id": "P1|2026-11-30|Benfica|Famalicao|market",
@@ -32030,8 +32067,12 @@
    "edge": 0.0325,
    "grade": "few",
    "added": "2026-11-26T00:29+00:00",
-   "status": "open",
-   "last_odds": 3.0
+   "status": "lost",
+   "last_odds": 3.0,
+   "score": "4:0",
+   "profit": -1.0,
+   "close_odds": 3.0,
+   "clv": -0.1113
   },
   {
    "id": "P1|2026-11-30|Benfica|Famalicao|model|1x2",
@@ -32054,8 +32095,12 @@
    "edge": 0.2563,
    "grade": "no",
    "added": "2026-11-26T00:29+00:00",
-   "status": "open",
-   "last_odds": 15.0
+   "status": "lost",
+   "last_odds": 15.0,
+   "score": "4:0",
+   "profit": -1.0,
+   "close_odds": 15.0,
+   "clv": 0.1097
   },
   {
    "id": "P1|2026-11-30|Benfica|Famalicao|market|1x2",
@@ -32078,8 +32123,12 @@
    "edge": 0.1999,
    "grade": "no",
    "added": "2026-11-26T00:29+00:00",
-   "status": "open",
-   "last_odds": 15.0
+   "status": "lost",
+   "last_odds": 15.0,
+   "score": "4:0",
+   "profit": -1.0,
+   "close_odds": 15.0,
+   "clv": 0.1097
   },
   {
    "id": "POL|2026-11-28|Wisla|Motor Lublin|model|1x2",
@@ -32102,8 +32151,12 @@
    "edge": 0.1081,
    "grade": "no",
    "added": "2026-11-26T00:29+00:00",
-   "status": "open",
-   "last_odds": 4.1
+   "status": "lost",
+   "last_odds": 4.1,
+   "score": "1:1",
+   "profit": -1.0,
+   "close_odds": 4.1,
+   "clv": 0.0664
   },
   {
    "id": "POL|2026-11-28|Wisla|Motor Lublin|market|1x2",
@@ -32126,8 +32179,12 @@
    "edge": 0.0654,
    "grade": "no",
    "added": "2026-11-26T00:29+00:00",
-   "status": "open",
-   "last_odds": 4.1
+   "status": "lost",
+   "last_odds": 4.1,
+   "score": "1:1",
+   "profit": -1.0,
+   "close_odds": 4.1,
+   "clv": 0.0664
   },
   {
    "id": "E0|2026-11-29|Everton|Liverpool|model|1x2",
@@ -32330,8 +32387,12 @@
    "edge": 0.0513,
    "grade": "no",
    "added": "2026-11-27T00:39+00:00",
-   "status": "open",
-   "last_odds": 7.5
+   "status": "lost",
+   "last_odds": 7.5,
+   "score": "1:1",
+   "profit": -1.0,
+   "close_odds": 7.5,
+   "clv": 0.0306
   },
   {
    "id": "P1|2026-11-30|Casa Pia|Sp Braga|market|1x2",
@@ -32354,8 +32415,12 @@
    "edge": 0.0228,
    "grade": "no",
    "added": "2026-11-27T00:39+00:00",
-   "status": "open",
-   "last_odds": 7.5
+   "status": "lost",
+   "last_odds": 7.5,
+   "score": "1:1",
+   "profit": -1.0,
+   "close_odds": 7.5,
+   "clv": 0.0306
   },
   {
    "id": "G1|2026-11-28|Iraklis|Panetolikos|model|1x2",
@@ -33890,8 +33955,12 @@
    "edge": 0.1322,
    "grade": "watch",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 7.0
+   "status": "lost",
+   "last_odds": 7.0,
+   "score": "2:2",
+   "profit": -1.0,
+   "close_odds": 5.75,
+   "clv": 0.222
   },
   {
    "id": "SP2|2026-11-30|Oviedo|Celta B|market|1x2",
@@ -33914,8 +33983,12 @@
    "edge": 0.1322,
    "grade": "watch",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 7.0
+   "status": "lost",
+   "last_odds": 7.0,
+   "score": "2:2",
+   "profit": -1.0,
+   "close_odds": 5.75,
+   "clv": 0.222
   },
   {
    "id": "F1|2026-11-28|Paris SG|Lorient|model|1x2",
@@ -34246,8 +34319,12 @@
    "edge": 0.1035,
    "grade": "watch",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 8.5
+   "status": "lost",
+   "last_odds": 8.5,
+   "score": "0:0",
+   "profit": -1.0,
+   "close_odds": 9.0,
+   "clv": 0.0049
   },
   {
    "id": "ARG|2026-11-29|Boca Juniors|Gimnasia L.P.|market|1x2",
@@ -34270,8 +34347,12 @@
    "edge": 0.1035,
    "grade": "watch",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 8.5
+   "status": "lost",
+   "last_odds": 8.5,
+   "score": "0:0",
+   "profit": -1.0,
+   "close_odds": 9.0,
+   "clv": 0.0049
   },
   {
    "id": "AUT|2026-11-28|A. Lustenau|SK Rapid|model|1x2",
@@ -34294,8 +34375,12 @@
    "edge": 0.1084,
    "grade": "no",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 8.5
+   "status": "lost",
+   "last_odds": 8.5,
+   "score": "2:3",
+   "profit": -1.0,
+   "close_odds": 9.0,
+   "clv": 0.0057
   },
   {
    "id": "AUT|2026-11-28|A. Lustenau|SK Rapid|market|1x2",
@@ -34318,8 +34403,12 @@
    "edge": 0.0618,
    "grade": "no",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 8.5
+   "status": "lost",
+   "last_odds": 8.5,
+   "score": "2:3",
+   "profit": -1.0,
+   "close_odds": 9.0,
+   "clv": 0.0057
   },
   {
    "id": "BRA|2026-11-27|Fluminense|Cruzeiro|model|1x2",
@@ -34342,8 +34431,12 @@
    "edge": 0.0376,
    "grade": "no",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 3.7
+   "status": "won",
+   "last_odds": 3.7,
+   "score": "0:1",
+   "profit": 2.7,
+   "close_odds": 4.5,
+   "clv": -0.1832
   },
   {
    "id": "BRA|2026-11-27|Fluminense|Cruzeiro|market|1x2",
@@ -34366,8 +34459,12 @@
    "edge": 0.0376,
    "grade": "no",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 3.7
+   "status": "won",
+   "last_odds": 3.7,
+   "score": "0:1",
+   "profit": 2.7,
+   "close_odds": 4.5,
+   "clv": -0.1832
   },
   {
    "id": "BRA|2026-11-29|Mirassol|Athletico-PR|model|1x2",
@@ -34390,8 +34487,12 @@
    "edge": 0.0664,
    "grade": "no",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 3.75
+   "status": "lost",
+   "last_odds": 3.75,
+   "score": "3:0",
+   "profit": -1.0,
+   "close_odds": 4.33,
+   "clv": -0.0834
   },
   {
    "id": "BRA|2026-11-29|Mirassol|Athletico-PR|market|1x2",
@@ -34414,8 +34515,12 @@
    "edge": 0.0664,
    "grade": "no",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 3.75
+   "status": "lost",
+   "last_odds": 3.75,
+   "score": "3:0",
+   "profit": -1.0,
+   "close_odds": 4.33,
+   "clv": -0.0834
   },
   {
    "id": "JPN|2026-11-28|Shimizu S-Pulse|Urawa Reds|model|1x2",
@@ -34438,8 +34543,12 @@
    "edge": 0.0575,
    "grade": "few",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 2.12
+   "status": "lost",
+   "last_odds": 2.12,
+   "score": "1:0",
+   "profit": -1.0,
+   "close_odds": 2.12,
+   "clv": -0.0891
   },
   {
    "id": "JPN|2026-11-28|Shimizu S-Pulse|Urawa Reds|market|1x2",
@@ -34462,8 +34571,12 @@
    "edge": 0.0575,
    "grade": "few",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 2.12
+   "status": "lost",
+   "last_odds": 2.12,
+   "score": "1:0",
+   "profit": -1.0,
+   "close_odds": 2.12,
+   "clv": -0.0891
   },
   {
    "id": "JPN|2026-11-28|Vissel Kobe|Chiba|model|1x2",
@@ -34486,8 +34599,12 @@
    "edge": 0.1552,
    "grade": "few",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 6.25
+   "status": "lost",
+   "last_odds": 6.25,
+   "score": "3:1",
+   "profit": -1.0,
+   "close_odds": 6.25,
+   "clv": 0.226
   },
   {
    "id": "JPN|2026-11-28|Vissel Kobe|Chiba|market|1x2",
@@ -34510,8 +34627,12 @@
    "edge": 0.1552,
    "grade": "few",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 6.25
+   "status": "lost",
+   "last_odds": 6.25,
+   "score": "3:1",
+   "profit": -1.0,
+   "close_odds": 6.25,
+   "clv": 0.226
   },
   {
    "id": "JPN|2026-11-29|Kawasaki Frontale|Gamba Osaka|model|1x2",
@@ -34534,8 +34655,12 @@
    "edge": 0.0889,
    "grade": "few",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 3.9
+   "status": "won",
+   "last_odds": 3.9,
+   "score": "1:2",
+   "profit": 2.9,
+   "close_odds": 3.9,
+   "clv": 0.1127
   },
   {
    "id": "JPN|2026-11-29|Kawasaki Frontale|Gamba Osaka|market|1x2",
@@ -34558,8 +34683,12 @@
    "edge": 0.0889,
    "grade": "few",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 3.9
+   "status": "won",
+   "last_odds": 3.9,
+   "score": "1:2",
+   "profit": 2.9,
+   "close_odds": 3.9,
+   "clv": 0.1127
   },
   {
    "id": "JPN|2026-11-29|Nagoya Grampus|Avispa Fukuoka|model|1x2",
@@ -34582,8 +34711,12 @@
    "edge": 0.062,
    "grade": "few",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 2.1
+   "status": "won",
+   "last_odds": 2.1,
+   "score": "1:0",
+   "profit": 1.1,
+   "close_odds": 2.1,
+   "clv": 0.0263
   },
   {
    "id": "JPN|2026-11-29|Nagoya Grampus|Avispa Fukuoka|market|1x2",
@@ -34606,8 +34739,12 @@
    "edge": 0.062,
    "grade": "few",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 2.1
+   "status": "won",
+   "last_odds": 2.1,
+   "score": "1:0",
+   "profit": 1.1,
+   "close_odds": 2.1,
+   "clv": 0.0263
   },
   {
    "id": "NOR|2026-11-28|Bodo/Glimt|KFUM Oslo|model|1x2",
@@ -34630,8 +34767,12 @@
    "edge": 0.0725,
    "grade": "no",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 12.0
+   "status": "lost",
+   "last_odds": 12.0,
+   "score": "6:0",
+   "profit": -1.0,
+   "close_odds": 13.0,
+   "clv": -0.0379
   },
   {
    "id": "NOR|2026-11-28|Bodo/Glimt|KFUM Oslo|market|1x2",
@@ -34654,8 +34795,12 @@
    "edge": 0.0725,
    "grade": "no",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 12.0
+   "status": "lost",
+   "last_odds": 12.0,
+   "score": "6:0",
+   "profit": -1.0,
+   "close_odds": 13.0,
+   "clv": -0.0379
   },
   {
    "id": "NOR|2026-11-30|Lillestrom|HamKam|market|1x2",
@@ -34678,8 +34823,12 @@
    "edge": 0.021,
    "grade": "no",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 4.75
+   "status": "lost",
+   "last_odds": 4.75,
+   "score": "2:0",
+   "profit": -1.0,
+   "close_odds": 4.2,
+   "clv": 0.0777
   },
   {
    "id": "USA|2026-11-28|Columbus Crew|Inter Miami|market|1x2",
@@ -34702,8 +34851,12 @@
    "edge": 0.0215,
    "grade": "no",
    "added": "2026-11-27T13:57+00:00",
-   "status": "open",
-   "last_odds": 2.6
+   "status": "lost",
+   "last_odds": 2.6,
+   "score": "1:0",
+   "profit": -1.0,
+   "close_odds": 2.45,
+   "clv": -0.0501
   },
   {
    "id": "E0|2026-11-28|Man United|Brentford|market|1x2",
@@ -34962,8 +35115,12 @@
    "edge": 0.0383,
    "grade": "no",
    "added": "2026-11-28T00:05+00:00",
-   "status": "open",
-   "last_odds": 4.0
+   "status": "won",
+   "last_odds": 4.0,
+   "score": "1:1",
+   "profit": 3.0,
+   "close_odds": 3.8,
+   "clv": 0.0329
   },
   {
    "id": "T1|2026-11-30|Besiktas|Galatasaray|market|1x2",
@@ -34986,8 +35143,12 @@
    "edge": 0.0383,
    "grade": "no",
    "added": "2026-11-28T00:05+00:00",
-   "status": "open",
-   "last_odds": 4.0
+   "status": "won",
+   "last_odds": 4.0,
+   "score": "1:1",
+   "profit": 3.0,
+   "close_odds": 3.8,
+   "clv": 0.0329
   },
   {
    "id": "G1|2026-11-28|Volos NFC|Asteras Tripolis|market|1x2",
@@ -35930,8 +36091,12 @@
    "edge": 0.0206,
    "grade": "few",
    "added": "2026-11-30T08:38+00:00",
-   "status": "open",
-   "last_odds": 2.0
+   "status": "won",
+   "last_odds": 2.0,
+   "score": "0:1",
+   "profit": 1.0,
+   "close_odds": 2.0,
+   "clv": -0.0727
   },
   {
    "id": "I1|2026-12-05|Frosinone|Inter|model|1x2",
@@ -36484,41 +36649,281 @@
    "added": "2026-12-01T02:29+00:00",
    "status": "open",
    "last_odds": 2.25
+  },
+  {
+   "id": "SC0|2026-12-02|Hearts|Aberdeen|model|1x2",
+   "match": "SC0|2026-12-02|Hearts|Aberdeen",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "SC0",
+   "league_name": "Szkocja · Premiership",
+   "date": "2026-12-02",
+   "time": "19:45",
+   "ko": "2026-12-02T19:45+00:00",
+   "home": "Hearts",
+   "away": "Aberdeen",
+   "side": "2",
+   "prob": 0.1886,
+   "odds": 5.5,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.0374,
+   "grade": "no",
+   "added": "2026-12-01T22:46+00:00",
+   "status": "open",
+   "last_odds": 5.5
+  },
+  {
+   "id": "SC0|2026-12-02|Hearts|Aberdeen|market|1x2",
+   "match": "SC0|2026-12-02|Hearts|Aberdeen",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "SC0",
+   "league_name": "Szkocja · Premiership",
+   "date": "2026-12-02",
+   "time": "19:45",
+   "ko": "2026-12-02T19:45+00:00",
+   "home": "Hearts",
+   "away": "Aberdeen",
+   "side": "2",
+   "prob": 0.1901,
+   "odds": 5.5,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.0455,
+   "grade": "no",
+   "added": "2026-12-01T22:46+00:00",
+   "status": "open",
+   "last_odds": 5.5
+  },
+  {
+   "id": "BRA|2026-12-03|Athletico-PR|Sao Paulo|model|1x2",
+   "match": "BRA|2026-12-03|Athletico-PR|Sao Paulo",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "BRA",
+   "league_name": "Brazylia · Serie A",
+   "date": "2026-12-03",
+   "time": "00:30",
+   "ko": "2026-12-03T00:30+00:00",
+   "home": "Athletico-PR",
+   "away": "Sao Paulo",
+   "side": "2",
+   "prob": 0.1585,
+   "odds": 7.0,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.1094,
+   "grade": "no",
+   "added": "2026-12-01T22:46+00:00",
+   "status": "open",
+   "last_odds": 7.0
+  },
+  {
+   "id": "BRA|2026-12-03|Athletico-PR|Sao Paulo|market|1x2",
+   "match": "BRA|2026-12-03|Athletico-PR|Sao Paulo",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "BRA",
+   "league_name": "Brazylia · Serie A",
+   "date": "2026-12-03",
+   "time": "00:30",
+   "ko": "2026-12-03T00:30+00:00",
+   "home": "Athletico-PR",
+   "away": "Sao Paulo",
+   "side": "2",
+   "prob": 0.1585,
+   "odds": 7.0,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.1094,
+   "grade": "no",
+   "added": "2026-12-01T22:46+00:00",
+   "status": "open",
+   "last_odds": 7.0
+  },
+  {
+   "id": "BRA|2026-12-03|Cruzeiro|Internacional|market|1x2",
+   "match": "BRA|2026-12-03|Cruzeiro|Internacional",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "BRA",
+   "league_name": "Brazylia · Serie A",
+   "date": "2026-12-03",
+   "time": "00:30",
+   "ko": "2026-12-03T00:30+00:00",
+   "home": "Cruzeiro",
+   "away": "Internacional",
+   "side": "1",
+   "prob": 0.3794,
+   "odds": 2.7,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.0242,
+   "grade": "no",
+   "added": "2026-12-01T22:46+00:00",
+   "status": "open",
+   "last_odds": 2.7
+  },
+  {
+   "id": "BRA|2026-12-03|Palmeiras|Coritiba|model|1x2",
+   "match": "BRA|2026-12-03|Palmeiras|Coritiba",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "BRA",
+   "league_name": "Brazylia · Serie A",
+   "date": "2026-12-03",
+   "time": "00:30",
+   "ko": "2026-12-03T00:30+00:00",
+   "home": "Palmeiras",
+   "away": "Coritiba",
+   "side": "1",
+   "prob": 0.4059,
+   "odds": 3.0,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.2177,
+   "grade": "no",
+   "added": "2026-12-01T22:46+00:00",
+   "status": "open",
+   "last_odds": 3.0
+  },
+  {
+   "id": "BRA|2026-12-03|Palmeiras|Coritiba|market|1x2",
+   "match": "BRA|2026-12-03|Palmeiras|Coritiba",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "BRA",
+   "league_name": "Brazylia · Serie A",
+   "date": "2026-12-03",
+   "time": "00:30",
+   "ko": "2026-12-03T00:30+00:00",
+   "home": "Palmeiras",
+   "away": "Coritiba",
+   "side": "1",
+   "prob": 0.4059,
+   "odds": 3.0,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.2177,
+   "grade": "no",
+   "added": "2026-12-01T22:46+00:00",
+   "status": "open",
+   "last_odds": 3.0
+  },
+  {
+   "id": "BRA|2026-12-03|Vasco|Vitoria|model|1x2",
+   "match": "BRA|2026-12-03|Vasco|Vitoria",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "BRA",
+   "league_name": "Brazylia · Serie A",
+   "date": "2026-12-03",
+   "time": "00:30",
+   "ko": "2026-12-03T00:30+00:00",
+   "home": "Vasco",
+   "away": "Vitoria",
+   "side": "2",
+   "prob": 0.1481,
+   "odds": 7.0,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.0365,
+   "grade": "no",
+   "added": "2026-12-01T22:46+00:00",
+   "status": "open",
+   "last_odds": 7.0
+  },
+  {
+   "id": "BRA|2026-12-03|Vasco|Vitoria|market|1x2",
+   "match": "BRA|2026-12-03|Vasco|Vitoria",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "BRA",
+   "league_name": "Brazylia · Serie A",
+   "date": "2026-12-03",
+   "time": "00:30",
+   "ko": "2026-12-03T00:30+00:00",
+   "home": "Vasco",
+   "away": "Vitoria",
+   "side": "2",
+   "prob": 0.1481,
+   "odds": 7.0,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.0365,
+   "grade": "no",
+   "added": "2026-12-01T22:46+00:00",
+   "status": "open",
+   "last_odds": 7.0
+  },
+  {
+   "id": "USA|2026-12-03|San Jose Earthquakes|Houston Dynamo|market|1x2",
+   "match": "USA|2026-12-03|San Jose Earthquakes|Houston Dynamo",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "USA",
+   "league_name": "USA · MLS",
+   "date": "2026-12-03",
+   "time": "03:00",
+   "ko": "2026-12-03T03:00+00:00",
+   "home": "San Jose Earthquakes",
+   "away": "Houston Dynamo",
+   "side": "2",
+   "prob": 0.2844,
+   "odds": 3.6,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.0237,
+   "grade": "no",
+   "added": "2026-12-01T22:46+00:00",
+   "status": "open",
+   "last_odds": 3.6
   }
  ],
  "summary": {
   "model_ou": {
-   "settled": 126,
+   "settled": 129,
    "won": 56,
-   "open": 19,
-   "profit": -7.98,
-   "roi": -0.0633,
-   "clv": -0.0253
+   "open": 16,
+   "profit": -10.98,
+   "roi": -0.0851,
+   "clv": -0.0256
   },
   "model_x": {
-   "settled": 454,
-   "won": 96,
-   "open": 57,
-   "profit": -26.1,
-   "roi": -0.0575,
-   "clv": 0.0199
+   "settled": 471,
+   "won": 100,
+   "open": 44,
+   "profit": -29.4,
+   "roi": -0.0624,
+   "clv": 0.0202
   },
   "market_ou": {
-   "settled": 87,
-   "won": 41,
-   "open": 9,
-   "profit": -4.57,
-   "roi": -0.0525,
-   "clv": -0.0078
+   "settled": 90,
+   "won": 42,
+   "open": 6,
+   "profit": -5.57,
+   "roi": -0.0619,
+   "clv": -0.0085
   },
   "market_x": {
-   "settled": 516,
-   "won": 115,
-   "open": 45,
-   "profit": -17.3,
-   "roi": -0.0335,
-   "clv": 0.0174
+   "settled": 535,
+   "won": 119,
+   "open": 32,
+   "profit": -22.6,
+   "roi": -0.0422,
+   "clv": 0.0177
   }
  },
- "updated": "2026-12-01T02:29+00:00"
+ "updated": "2026-12-01T22:46+00:00"
 }
