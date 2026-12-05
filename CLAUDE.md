@@ -203,6 +203,16 @@ portfel £1001.60, 4 rozliczone zakłady (2 trafione), 4 otwarte, 7 z 8 zakład�
   jeśli kwota jest w gross, obecna linijka PAYSLIP zostanie odrzucona (basic + sat ≠ gross) – trzeba rozszerzyć format
   (np. `| nights N £X`) i naukę o stawkę za noc (uwaga: czy opodatkowana). Test `godziny/testy/test_nightout.py`
   (sprawdzony na 2 zepsutych wersjach – łapie utratę nocy przy edycji godziny i w kopii).
+- **5.12 – Godziny wersja 14** (Radek z czatu, screen Timesheet + wiadomość z biura „02.12.26 - HAY607, 03.12.26 - HAY608 …
+  night out codes on your Haywards time sheet and your agency time sheet”): z Timesheet usunięta liczba dziesiętna przy sumie
+  („(62.50 h)”; w karcie tygodnia i w podsumowaniu do wysłania została). Kody nocek: pod każdym dniem z 🌙 pole „🌙 Night out
+  code” (`entry.nc`, wielkie litery, do 20 znaków, zapis przy każdym znaku bez przerysowania listy), odznaczenie 🌙 kasuje kod,
+  zmiana godziny go zachowuje (`savePicker`); na Timesheet pod sumami tabelka „Night out | Code” (np. „Wed 2/12 – Thu 3/12 |
+  HAY607”, brak kodu = „—”), więc jest też na obrazku „Save image”; kod w podsumowaniu („+ night out HAY607”) i w kopii
+  zapasowej. `sw.js` → `godziny-v14`. Test `godziny/testy/test_nightout.py` rozszerzony o kody (sprawdzony na 2 zepsutych
+  wersjach: zmiana godziny gubi kod; suma z liczbą dziesiętną). Wysokość arkusza na 390 px (zmierzone): 3 nocki – dół 675 px
+  (test „jeden ekran” ma limit 700), 5 nocek – 746 px; w „Full screen” pasek przycisków znika, więc na telefonie powinno się
+  zmieścić, ale tego nie sprawdzano na prawdziwym telefonie.
 
 - **23.11 – poniedziałkowe sprawdzenie (rutyna):** 8 ostatnich aktualizacji GitHuba zielonych (ale co ok. 8–9 h zamiast
   co 4 h – opóźnienia harmonogramu GitHuba, bez wpływu), 0 błędów agenta, kod agenta bez zmian od 9.11 (testów nie puszczano).

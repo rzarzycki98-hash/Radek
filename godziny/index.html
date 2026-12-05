@@ -192,6 +192,9 @@
     }
     .moon[aria-pressed="true"] { filter: none; opacity: 1; border-color: var(--accent); background: var(--accent-soft); }
     .ts-table .moon-mark { margin-left: 3px; font-size: 0.85em; }
+    .night-code { display: flex; align-items: center; gap: 10px; margin-top: 8px; color: var(--muted); font-size: 0.9rem; }
+    .night-code span { white-space: nowrap; }
+    .night-code input { flex: 1; text-transform: uppercase; letter-spacing: 0.03em; }
 
     .day-gross { margin-top: 6px; font-size: 0.85rem; color: var(--muted); }
 
@@ -350,8 +353,8 @@
     .ts-table sup { font-size: 0.7em; color: #687384; }
     .ts-total { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-top: 12px; }
     .ts-total .big { font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; }
-    .ts-total .dec { color: #4a5566; font-variant-numeric: tabular-nums; }
     .ts-sub { margin-top: 2px; color: #4a5566; font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+    .ts-nights { margin-top: 14px; }
     .ts-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
     .ts-hint { margin-top: 8px; }
     /* Screenshot mode: only the sheet is left on screen (browser bar and phone status bar go too, in full screen). */
@@ -444,7 +447,7 @@
       <input id="import-file" type="file" accept="application/json,.json" hidden>
     </div>
 
-    <p class="muted version">Version 13 · 17/11/2026</p>
+    <p class="muted version">Version 14 · 05/12/2026</p>
   </main>
 
   <section id="ts" class="ts" hidden>
@@ -466,9 +469,13 @@
       </table>
       <div class="ts-total">
         <span>Total hours</span>
-        <span><span id="ts-total" class="big"></span> <span id="ts-dec" class="dec"></span></span>
+        <span id="ts-total" class="big"></span>
       </div>
       <div id="ts-sub" class="ts-sub"></div>
+      <table id="ts-nights" class="ts-table ts-nights" hidden>
+        <thead><tr><th>Night out</th><th>Code</th></tr></thead>
+        <tbody id="ts-nights-body"></tbody>
+      </table>
     </div>
     <div class="ts-actions">
       <button id="ts-full" class="primary" type="button">Full screen</button>
@@ -847,6 +854,7 @@
         gross.className = 'day-gross';
 
         li.append(head, times, gross);
+        if (entry.n) li.append(nightCodeField(k, entry.nc));
         if (picker && picker.k === k) {
           (picker.field === 's' ? start : end).classList.add('active');
           li.append(buildPicker());
@@ -908,6 +916,7 @@
       const prev = state.days[k] || {};
       const entry = { s: prev.s || '', e: prev.e || '', b: BREAK };
       if (prev.n) entry.n = 1;
+      if (prev.nc) entry.nc = prev.nc;
       entry[field] = `${pad(picker.h)}:${pad(picker.m)}`;
       state.days[k] = entry;
       save();
@@ -1005,13 +1014,49 @@
     // Night out = slept in the cab after this day's shift (marked on the day the night starts).
     function toggleNight(k) {
       const entry = Object.assign({ s: '', e: '', b: BREAK }, state.days[k]);
-      if (entry.n) delete entry.n;
-      else entry.n = 1;
+      if (entry.n) {
+        delete entry.n;
+        delete entry.nc;
+      } else entry.n = 1;
       if (!entry.s && !entry.e && !entry.n) delete state.days[k];
       else state.days[k] = entry;
       save();
       render();
       toast(entry.n ? 'Night out added' : 'Night out removed');
+    }
+
+    // Night out code from the transport office (e.g. HAY607); it has to be on the agency timesheet.
+    function cleanCode(value) {
+      return String(value).trim().toUpperCase().slice(0, 20);
+    }
+
+    function nightCodeField(k, code) {
+      const label = document.createElement('label');
+      label.className = 'night-code';
+      const text = document.createElement('span');
+      text.textContent = '🌙 Night out code';
+      const input = document.createElement('input');
+      input.type = 'text';
+      input.value = code || '';
+      input.placeholder = 'e.g. HAY607';
+      input.maxLength = 20;
+      input.autocomplete = 'off';
+      input.spellcheck = false;
+      input.setAttribute('autocapitalize', 'characters');
+      input.setAttribute('enterkeyhint', 'done');
+      // Saved on every keystroke without redrawing the list, so the keyboard stays open.
+      input.addEventListener('input', () => {
+        const entry = state.days[k];
+        if (!entry) return;
+        const v = cleanCode(input.value);
+        if (v) entry.nc = v;
+        else delete entry.nc;
+        save();
+      });
+      input.addEventListener('change', () => { input.value = (state.days[k] && state.days[k].nc) || ''; });
+      input.addEventListener('keydown', (e) => { if (e.key === 'Enter') input.blur(); });
+      label.append(text, input);
+      return label;
     }
 
     function updateRow(li) {
@@ -1021,15 +1066,13 @@
       if (r) {
         net.textContent = fmt(r.net);
         net.classList.remove('empty');
-        gross.textContent = `On site ${fmt(r.gross)} − break ${fmt(r.brk)}`
-          + (state.days[li.dataset.key].n ? ' · 🌙 night out' : '');
+        gross.textContent = `On site ${fmt(r.gross)} − break ${fmt(r.brk)}`;
         gross.hidden = false;
       } else {
         const entry = state.days[li.dataset.key];
         net.textContent = entry && (entry.s || entry.e) ? 'add finish time' : 'day off';
         net.classList.add('empty');
-        gross.textContent = '🌙 night out';
-        gross.hidden = !(entry && entry.n);
+        gross.hidden = true;
       }
     }
 
@@ -1152,10 +1195,20 @@
       $('ts-name').textContent = state.name || '';
       $('ts-week').textContent = `Week ${isoWeek(monday)} · ${rangeLabel(monday)} ${sun.getFullYear()} (Mon–Sun)`;
       const rows = [];
+      const nights = [];
       for (let i = 0; i < 7; i++) {
         const date = addDays(monday, i);
         const entry = state.days[key(date)];
         const r = minutes(entry);
+        if (entry && entry.n) {
+          const night = document.createElement('tr');
+          const when = document.createElement('td');
+          when.textContent = `${SHORT_DAYS[i]} ${dm(date)} – ${SHORT_DAYS[(i + 1) % 7]} ${dm(addDays(date, 1))}`;
+          const code = document.createElement('td');
+          code.textContent = entry.nc || '—';
+          night.append(when, code);
+          nights.push(night);
+        }
         const tr = document.createElement('tr');
         const cells = [DAY_NAMES[i], dm(date)];
         if (r) {
@@ -1191,9 +1244,10 @@
       $('ts-body').replaceChildren(...rows);
       const w = weekStats(monday);
       $('ts-total').textContent = fmt(w.net);
-      $('ts-dec').textContent = `(${decimal(w.net)})`;
       $('ts-sub').textContent = `Days worked: ${w.days} · Time on site: ${fmt(w.gross)} · Breaks: ${fmt(w.brk)}`
         + (w.nights ? ` · Night outs: ${w.nights} 🌙` : '');
+      $('ts-nights-body').replaceChildren(...nights);
+      $('ts-nights').hidden = !nights.length;
     }
 
     // Screenshot mode: hide everything but the sheet; full screen also hides Chrome's bar and the phone's status bar.
@@ -1297,8 +1351,9 @@
         const date = addDays(monday, i);
         const entry = state.days[key(date)];
         const r = minutes(entry);
-        if (r) lines.push(`${SHORT_DAYS[i]} ${dm(date)}: ${entry.s}–${entry.e} → ${fmt(r.net)}${entry.n ? ' + night out' : ''}`);
-        else if (entry && entry.n) lines.push(`${SHORT_DAYS[i]} ${dm(date)}: night out`);
+        const night = entry && entry.n ? `night out${entry.nc ? ' ' + entry.nc : ''}` : '';
+        if (r) lines.push(`${SHORT_DAYS[i]} ${dm(date)}: ${entry.s}–${entry.e} → ${fmt(r.net)}${night ? ' + ' + night : ''}`);
+        else if (night) lines.push(`${SHORT_DAYS[i]} ${dm(date)}: ${night}`);
       }
       const w = weekStats(monday);
       lines.push(`Total: ${fmt(w.net)} (${decimal(w.net)}), ${daysLabel(w.days)}, breaks deducted: ${fmt(w.brk)}`
@@ -1349,7 +1404,11 @@
           const times = TIME_RE.test(entry.s || '') && TIME_RE.test(entry.e || '');
           if (!times && !entry.n) continue;
           state.days[k] = { s: times ? entry.s : '', e: times ? entry.e : '', b: BREAK };
-          if (entry.n) state.days[k].n = 1;
+          if (entry.n) {
+            state.days[k].n = 1;
+            const code = typeof entry.nc === 'string' ? cleanCode(entry.nc) : '';
+            if (code) state.days[k].nc = code;
+          }
           count += 1;
         }
         let slips = 0;

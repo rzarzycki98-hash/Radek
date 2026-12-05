@@ -1,5 +1,5 @@
 // Bump the version when any cached file changes so phones pick up the update.
-const CACHE = 'godziny-v13';
+const CACHE = 'godziny-v14';
 const FILES = [
   './',
   'index.html',
