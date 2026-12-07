@@ -10,7 +10,7 @@ w `gole/HISTORIA.md`.
 
 **Historia wszystkich rozmów i ustaleń (od 14.10.2026), wczytywana automatycznie:** @gole/HISTORIA.md
 
-## Na czym skończyliśmy – 21.10.2026 (ostatni wpis: 7.12.2026)
+## Na czym skończyliśmy – 21.10.2026 (ostatni wpis: 7.12.2026, przegląd tygodnia)
 
 Sesja „naprawa błędów i skuteczność agenta” (szczegóły i liczby: `gole/HISTORIA.md`, 21.10). Stan przed zmianami:
 portfel £1001.60, 4 rozliczone zakłady (2 trafione), 4 otwarte, 7 z 8 zakładów na Under, „vs zamknięcie” −4.6%.
@@ -267,29 +267,29 @@ portfel £1001.60, 4 rozliczone zakłady (2 trafione), 4 otwarte, 7 z 8 zakład�
   piłkarskiego (otwarte Undery są sprzed zmiany). Do obserwacji: czy przy samym rynku agent znajdzie zakłady (gra, gdy
   bukmacher płaci 3%+ ponad uczciwą cenę) i czy pojawią się Overy.
 
-**Do sprawdzenia w najbliższych dniach:**
+- **7.12 – przegląd tygodnia (Claude ocenia własną pracę)** (Radek: „automatyzacja, która będzie wymuszała, żeby Claude
+  co tydzień sprawdzał swoją pracę, analizował wstecz i oceniał”). Wybory (z opcji): ocena własnej pracy z tygodnia
+  + decyzji i ich skutków + repo agent-stl; wymuszenie „rutyna + bezpiecznik”; wynik w pliku w repo. Zrobione: skill
+  `/przeglad-tygodnia`, plik `PRZEGLADY.md` (najnowszy na górze: ocena N/5, 6 sekcji, 1–3 „Zasady na przyszłość”),
+  test `.claude/testy/test_przeglad.py` + przebieg „Przegląd tygodnia – pilnowanie” (`claude-przeglad.yml`, codziennie
+  10:23 UTC – czerwony, gdy przegląd ma 9+ dni), hook SessionStart `.claude/hooks/przeglad.py` (na starcie rozmowy
+  zasady z ostatniego przeglądu albo „PRZEGLĄD ZALEGŁY”), krok w poniedziałkowej rutynie. Pierwszy przegląd
+  (30.11–6.12): **3/5**. Znalazł prawdziwy błąd: Godziny v14 zepsuła `godziny/testy/test_timesheet.py` (czekał na
+  usunięte „(62.50 h)”) – test poprawiony, teraz pilnuje, żeby liczby dziesiętnej nie było (sprawdzony na v13).
+  Wszystkie 4 testy Godzin zielone. Playwright w chmurze to teraz 1.63.0 (poprawione niżej). **Czeka na Radka:**
+  rutyna poniedziałkowa jest od 7.12 08:23 wyłączona – bez niej przegląd nie zrobi się sam (test na GitHubie
+  zaświeci się na czerwono 16.12); przebieg testów Godzin na GitHubie (propozycja z przeglądu).
 
-0. **Nowe skille:** w poniedziałek 26.10 „Raport tygodnia” za 19–25.10 (karta na stronie Agent, `agent.json` → `weekly`);
-   czy Radek utworzył rutynę w Routines (tekst w `.claude/rutyna-poniedzialkowa.md`); „Zdrowie agenta” (Nauka) – paski powinny być zielone, złote = źródło nie odpowiedziało.
-   Przebieg „Linia Goli – testy” przy każdej zmianie kodu powinien być zielony.
-0. **Over/Under:** czy w liczniku pojawiają się zakłady na Over, gdy kursy mają przewagę (licznik w `stan.py`).
-1. **Nowa uczciwa cena.** Po pierwszej aktualizacji z nowym kodem: w `gole/liga/<kod>.json` pole `fair.ou_src` powinno
-   mieć „Pinnacle” (albo „giełda”) zamiast „UK”; w `status.sources.odds` brak błędów; zapytań ubywa jak dotąd (2 na ligę).
-   Pinnacle w The Odds API podaje zwykle linię 2.75 – silnik przelicza ją na 2.5 (`engine.over25_from_line`).
-2. **Mniej zakładów.** Waga modelu w większości lig spadnie do 0 (`data.json` → `leagues[].params.w_ou`), więc „Model + rynek”
-   gra tylko, gdy bukmacher agenta płaci 3%+ ponad Pinnacle. Kilka zakładów tygodniowo albo mniej jest w porządku.
-   Patrz, czy „vs zamknięcie” nowych zakładów jest bliżej zera albo na plusie.
-3. **ESPN jako zapas:** mecz bez wyniku w football-data 72 h po pierwszym gwizdku rozlicza się z ESPN (`res_src: "ESPN"`);
-   gdy football-data go opublikuje, dopisuje się CLV, a przy innym wyniku zakład jest poprawiany (`note` „Poprawka”).
-   Dopasowanie nazw drużyn ESPN ↔ football-data (`engine.team_sim`, próg 1.3) sprawdzone tylko na Anglii i Grecji.
-4. **Krytyk:** zmiana źródła uczciwej ceny (UK → Pinnacle) nie liczy się jako ruch rynku (`pk_src`); sprawdź, czy
-   `rynek_przeciw` nie blokuje nagle wielu meczów.
-5. **NBA:** 21.10 rozegrane 3 mecze; kod bez błędów. Agent zacznie obstawiać, gdy każda drużyna rozegra 5 meczów.
-   Strojenie modelu NBA (np. Pinnacle jako uczciwa linia) – później.
-6. **Limit kursów:** 21.10 zostało 318 zapytań do końca miesiąca (ok. 26 dziennie).
-7. **Pierwsza nauka:** po 30 rozliczonych zakładach w danym sporcie agent zacznie sam zmieniać zasady.
-8. **find-skills (4.11):** gdy Radek odblokuje skills.sh – w nowej sesji w chmurze `npx skills find playwright` powinno
-   pokazać listę skilli (wcześniej błąd sieci). Przebieg „Skille Claude – test” przy zmianach w `.claude/skills` – zielony.
+**Do sprawdzenia w najbliższych dniach** (wyczyszczone 7.12 – załatwione: raport tygodnia, ESPN, NBA, start nauki):
+
+1. **Przegląd tygodnia:** w poniedziałek 14.12 rutyna dopisuje nowy przegląd na górze `PRZEGLADY.md`, a przebieg
+   „Przegląd tygodnia – pilnowanie” jest zielony. Czy rozmowy stosują „Zasady na przyszłość”.
+2. **Bez wagi modelu (od 1.12 `w_ou` = 0 we wszystkich ligach):** czy agent znajduje zakłady piłkarskie przy samym
+   rynku, czy pojawiają się Overy i czy „vs zamknięcie” nowych zakładów jest bliżej zera.
+3. **Uczciwa cena:** `fair.ou_src` w `gole/liga/<kod>.json` – „Pinnacle” albo „giełda”, nie „UK”.
+4. **Krytyk:** czy `rynek_przeciw` nie blokuje nagle wielu meczów.
+5. **Nauka:** piłka ma 36 rozliczonych zakładów – pierwsza zmiana zasad z powodem w dzienniku.
+6. **Czeka na Radka (od 3–6 tygodni):** skills.sh, skrypt wtyczek, klucz Gemini – zapytać z opcjami: zrobić czy porzucić.
 
 ## Szybki start w nowej rozmowie
 
@@ -329,6 +329,7 @@ portfel £1001.60, 4 rozliczone zakłady (2 trafione), 4 otwarte, 7 z 8 zakład�
 | `.github/workflows/linia-goli.yml` | automatyczna aktualizacja |
 | `.github/workflows/linia-goli-testy.yml` | testy przy każdej zmianie kodu (test_skills.py + strona 390 px w Chromium) |
 | `.github/workflows/linia-goli-diagnoza.yml` | diagnoza tylko do odczytu: model na historii i źródła danych |
+| `.github/workflows/claude-przeglad.yml`, `PRZEGLADY.md` | przegląd tygodnia: Claude ocenia własną pracę; przebieg czerwony, gdy najnowszy przegląd ma 9+ dni |
 | `.github/workflows/claude-skille.yml` | test skilli Claude (`.claude/testy/test_skille.py`) przy każdej zmianie w `.claude/skills` |
 | `.claude/skills/`, `.claude/hooks/straznik.py`, `.claude/settings.json`, `.claude/testy/` | komendy-skille, bezpieczniki i test skilli dla Claude (patrz „Skille i bezpieczniki Claude”) |
 
@@ -432,6 +433,8 @@ Dla Claude pracującego nad tym repozytorium (każdy wątek projektu je ma):
   albo z `--out gole`, ręczne zmiany `gole/agent.json` / `gole/agent_analizy.json` (Edit/Write, `>`, `sed -i`, `rm`, `mv`,
   `cp` na nie) i force push. Czytanie i kopiowanie tych plików do folderu tymczasowego działa. Uwaga: blokuje też polecenia,
   które tylko zawierają taki tekst (np. test z napisem force push) – takie rzeczy rób przez plik ze skryptem.
+- **Przegląd tygodnia** (7.12.2026): skill `/przeglad-tygodnia`, wynik w `PRZEGLADY.md`; pilnują go hook
+  `.claude/hooks/przeglad.py` (SessionStart) i przebieg „Przegląd tygodnia – pilnowanie” (czerwony po 8 dniach bez przeglądu).
 - **Testy automatyczne**: „Linia Goli – testy” i (od 4.11) „Skille Claude – test” na GitHubie (wyżej, „Jak to działa
   automatycznie”). Nowy skill w `.claude/skills` → najpierw `python3 .claude/testy/test_skille.py`.
 - **Wtyczki Claude Code (23.10.2026, Radek wysłał screen z filmu i napisał „zainstaluj te wtyczki”)** – włączone
@@ -537,7 +540,8 @@ Dla Claude pracującego nad tym repozytorium (każdy wątek projektu je ma):
 - NBA: podmieniony `ESPNSource._get` (symulowany sezon) i prosty obiekt zamiast `OddsAPI` (pola `key`, `c`, metoda `_get`).
 - Model na historii: `python3 gole/testy/historia.py` (tylko z internetem, czyli na GitHub Actions – przebieg „Linia Goli –
   diagnoza”; lokalnie `--local DIR` na danych symulowanych). Źródła danych z GitHuba: `gole/testy/diagnoza_zrodel.py`.
-- Playwright w chmurze Claude: `pip install playwright==1.56.0` (pasuje do Chromium w `/opt/pw-browsers`).
+- Playwright w chmurze Claude: `pip install playwright==1.63.0` (7.12.2026 pasuje do Chromium w `/opt/pw-browsers`;
+  gdy przeglądarka „doesn't exist” – sprawdź wersję: `node -e "console.log(require('playwright/package.json').version)"`).
 - Strona: kopia `gole/` w folderze tymczasowym, `python3 -m http.server`, Playwright + Chromium na szerokości 390 px
   (w chmurze Claude: `PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`); bez błędów JS i bez poziomego przewijania.
 

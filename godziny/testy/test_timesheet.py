@@ -73,10 +73,13 @@ with sync_playwright() as p:
         for part in ("Timesheet", "Test Driver", "Week 47", "16–22 November 2026"):
             if part not in head:
                 bad.append(f"{scheme}: Timesheet header lacks {part!r}: {head!r}")
-        tot = pg.inner_text("#ts-total") + " " + pg.inner_text("#ts-dec") + " " + pg.inner_text("#ts-sub")
-        for part in ("28 h 45 min", "(28.75 h)", "Days worked: 3", "Time on site: 31 h", "Breaks: 2 h 15 min"):
+        tot = pg.inner_text("#ts-total") + " " + pg.inner_text("#ts-sub")
+        for part in ("28 h 45 min", "Days worked: 3", "Time on site: 31 h", "Breaks: 2 h 15 min"):
             if part not in tot:
                 bad.append(f"{scheme}: Timesheet totals lack {part!r}: {tot!r}")
+        # Radek 5.12.2026: no decimal hours on the Timesheet (the week card and the summary keep them)
+        if pg.locator("#ts-dec").count() or "28.75" in pg.inner_text("#ts"):
+            bad.append(f"{scheme}: decimal hours (28.75 h) are back on the Timesheet")
         if "£" in pg.inner_text("#ts"):
             bad.append(f"{scheme}: money shown on the Timesheet")
         if "finish − start" in pg.inner_text("#ts") or pg.locator("#ts-note").count():

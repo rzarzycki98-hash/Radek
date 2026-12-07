@@ -1,0 +1,23 @@
+name: Przegląd tygodnia – pilnowanie
+
+# Red when Claude's newest weekly self-review in PRZEGLADY.md is older than 8 days (see .claude/skills/przeglad-tygodnia).
+# Daily at 10:23 UTC on main; also on every change of the review file, the test or this workflow. Read only.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 10 * * *"
+  push:
+    branches: [main, "claude/**", "ccr-**"]
+    paths: ["PRZEGLADY.md", ".claude/testy/test_przeglad.py", ".claude/hooks/przeglad.py", ".github/workflows/claude-przeglad.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Czy przegląd tygodnia jest świeży (.claude/testy/test_przeglad.py)
+        run: python3 .claude/testy/test_przeglad.py

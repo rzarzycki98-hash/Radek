@@ -176,6 +176,13 @@ osi czasu.
   nie działa wcale). **Decyzja Radka:** nie instalować, zostać przy `watch`, a klucz Gemini dodać teraz z laptopa
   jako „Network secret” środowiska (klucz nigdy w czacie ani w repo).
 
+### 7.12.2026 – przegląd tygodnia
+
+- Radek: automatyzacja, która co tydzień zmusza Claude do sprawdzenia własnej pracy wstecz i oceny. **Wybory Radka:**
+  ocena pracy Claude z tygodnia, decyzji i ich skutków, także w repo Agenta Pomysłów; „rutyna + bezpiecznik” (krok
+  w poniedziałkowej rutynie, czerwony test na GitHubie po 8 dniach bez przeglądu, przypomnienie na starcie rozmowy);
+  wynik w pliku `PRZEGLADY.md`. Pierwszy przegląd: 3/5 – złapał test Godzin zepsuty 5.12 (poprawiony).
+
 ## Pomysły Radka – co się z nimi stało
 
 | Pomysł | Co się stało |
@@ -199,6 +206,7 @@ osi czasu.
 | find-skills w chmurze (4.11) | Zrobione: poprawka (instalacja do repo, zapasowe szukanie, sprawdzenie bezpieczeństwa) i test na GitHubie; odblokowanie skills.sh czeka na Radka |
 | Over, gdy model spodziewa się 2.6+ gola (21.10) | Na historii traciło (−3.7%); dodane jako taktyka na sucho `xg` – pieniądze tylko, jeśli się sprawdzi |
 | Skill do oglądania filmów z TikToka (16.11) | Zrobione: `watch` w `.claude/skills`; pliki wideo działają od razu, YouTube przez darmowy klucz Gemini |
+| Claude co tydzień ocenia własną pracę (7.12) | Zrobione: `/przeglad-tygodnia`, `PRZEGLADY.md`, test na GitHubie i przypomnienie na starcie rozmowy |
 | Wynik 1X2 dla agenta | Odrzucone – Radek wybrał gole |
 | Powiadomienia na telefon | Odrzucone – Radek wybrał raport tylko na stronie |
 
