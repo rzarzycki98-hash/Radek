@@ -10,7 +10,7 @@ w `gole/HISTORIA.md`.
 
 **Historia wszystkich rozmów i ustaleń (od 14.10.2026), wczytywana automatycznie:** @gole/HISTORIA.md
 
-## Na czym skończyliśmy – 21.10.2026
+## Na czym skończyliśmy – 21.10.2026 (ostatni wpis: 7.12.2026)
 
 Sesja „naprawa błędów i skuteczność agenta” (szczegóły i liczby: `gole/HISTORIA.md`, 21.10). Stan przed zmianami:
 portfel £1001.60, 4 rozliczone zakłady (2 trafione), 4 otwarte, 7 z 8 zakładów na Under, „vs zamknięcie” −4.6%.
@@ -249,6 +249,23 @@ portfel £1001.60, 4 rozliczone zakłady (2 trafione), 4 otwarte, 7 z 8 zakład�
   → prawie same Undery w Premier League, kursy gorsze niż zamknięcie): (a) zostawić – nauka zareaguje po 30 rozliczonych
   zakładach piłkarskich (jest 24, 6 rozegranych czeka na wynik, więc pewnie w tym tygodniu); (b) `/diagnoza` na historii
   dla wagi 0.6 w E0; (c) ograniczyć wagę modelu z góry (np. do 0.3).
+
+- **7.12 – poniedziałkowe sprawdzenie (rutyna):** 12 ostatnich aktualizacji GitHuba zielonych (nadal ok. 2–3 na dobę,
+  jedna przerwa ok. 27 h 2–4.12 – opóźnienia harmonogramu GitHuba), 0 błędów agenta, kod agenta bez zmian (doszły tylko
+  Godziny v14; testów agenta nie puszczano). Portfel £1021.11 (+£21.11), rozliczone 45 (49% trafionych; piłka 36 i +£6.82,
+  NBA 9 i +£14.29), otwarte 8 – wszystkie Under (7 rozegranych 4–6.12, czekają na wynik; Cagliari – Venezia 12.12).
+  „Vs zamknięcie” −4.4% (piłka −5.0%, NBA 0.0%); gotowość: nie (dzień 52/90, zakłady 45/200). Raport tygodnia 30.11–6.12
+  jeszcze nie powstał (pisze go pierwsza poniedziałkowa aktualizacja), ostatni 23–29.11 (7 rozliczonych, −£6.47, 0 Over /
+  12 Under). Over/Under piłka: 7 dni oceny 74/116, zakłady 0/7; 30 dni oceny 202/214, zakłady 0/21. Rozliczenia w porządku:
+  brak zakładu bez oceny po meczu, 4 zakłady NBA bez „vs zamknięcie” (`bez_porownania`, postawione 1–2 h przed meczem – tak
+  ma być); CLV z giełdy Betfair 32, ostatni kurs 5, średnia 4; ESPN rozliczył 1 ocenę w B1 (bez zakładu). football-data
+  spóźnia się: E0 do 3.12, reszta 29.11–2.12 (8 lig `stale`). Zapytania o kursy: 426 (nowy miesiąc, OK); „Zdrowie”: 11 z 42
+  przebiegów z chwilowym problemem `odds`, ostatni bez błędu. ClubElo nadal nie działa (timeout). Piłka ma już 36
+  rozliczonych zakładów (nauka aktywna), ale żaden krok nauki jeszcze nic nie zmienił. Bez zmian w kodzie i zasadach.
+  **Ważne – propozycja z 16.11 załatwiła się sama:** waga modelu w Premier League (`w_ou`) spadła 1.12 z 0.7 do 0
+  (automatyczny dobór wagi na historii), teraz 0 we wszystkich 11 ligach. Od 30.11 agent nie postawił żadnego nowego zakładu
+  piłkarskiego (otwarte Undery są sprzed zmiany). Do obserwacji: czy przy samym rynku agent znajdzie zakłady (gra, gdy
+  bukmacher płaci 3%+ ponad uczciwą cenę) i czy pojawią się Overy.
 
 **Do sprawdzenia w najbliższych dniach:**
 
