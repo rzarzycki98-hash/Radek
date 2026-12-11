@@ -36444,7 +36444,7 @@
    "grade": "watch",
    "added": "2026-11-30T08:38+00:00",
    "status": "open",
-   "last_odds": 15.0
+   "last_odds": 17.0
   },
   {
    "id": "SP1|2026-12-12|Malaga|Barcelona|market|1x2",
@@ -36468,7 +36468,7 @@
    "grade": "watch",
    "added": "2026-11-30T08:38+00:00",
    "status": "open",
-   "last_odds": 15.0
+   "last_odds": 17.0
   },
   {
    "id": "SP1|2026-12-13|Ath Madrid|Valencia|model|1x2",
@@ -37275,7 +37275,7 @@
    "grade": "few",
    "added": "2026-12-02T21:41+00:00",
    "status": "open",
-   "last_odds": 5.8
+   "last_odds": 5.0
   },
   {
    "id": "D1|2026-12-12|Dortmund|Augsburg|market|1x2",
@@ -37299,7 +37299,7 @@
    "grade": "few",
    "added": "2026-12-02T21:41+00:00",
    "status": "open",
-   "last_odds": 5.8
+   "last_odds": 5.0
   },
   {
    "id": "I1|2026-12-05|Monza|Como|market|1x2",
@@ -37567,7 +37567,7 @@
    "grade": "few",
    "added": "2026-12-04T01:11+00:00",
    "status": "open",
-   "last_odds": 4.4
+   "last_odds": 4.3
   },
   {
    "id": "D1|2026-12-13|Hoffenheim|Bayern Munich|market|1x2",
@@ -37591,7 +37591,7 @@
    "grade": "few",
    "added": "2026-12-04T01:11+00:00",
    "status": "open",
-   "last_odds": 4.4
+   "last_odds": 4.3
   },
   {
    "id": "SP1|2026-12-13|Real Madrid|Osasuna|model|1x2",
@@ -40611,7 +40611,7 @@
    "grade": "few",
    "added": "2026-12-09T17:59+00:00",
    "status": "open",
-   "last_odds": 11.5
+   "last_odds": 9.5
   },
   {
    "id": "D1|2026-12-18|Bayern Munich|Werder Bremen|market|1x2",
@@ -40635,7 +40635,7 @@
    "grade": "few",
    "added": "2026-12-09T17:59+00:00",
    "status": "open",
-   "last_odds": 11.5
+   "last_odds": 9.5
   },
   {
    "id": "D1|2026-12-19|Leverkusen|Ein Frankfurt|model|1x2",
@@ -40828,6 +40828,126 @@
    "added": "2026-12-10T08:53+00:00",
    "status": "open",
    "last_odds": 16.0
+  },
+  {
+   "id": "D1|2026-12-20|Union Berlin|Hoffenheim|model|1x2",
+   "match": "D1|2026-12-20|Union Berlin|Hoffenheim",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "D1",
+   "league_name": "Niemcy · Bundesliga",
+   "date": "2026-12-20",
+   "time": "16:30",
+   "ko": "2026-12-20T16:30+00:00",
+   "home": "Union Berlin",
+   "away": "Hoffenheim",
+   "side": "1",
+   "prob": 0.2823,
+   "odds": 3.7,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0444,
+   "grade": "few",
+   "added": "2026-12-11T05:57+00:00",
+   "status": "open",
+   "last_odds": 3.7
+  },
+  {
+   "id": "D1|2026-12-20|Union Berlin|Hoffenheim|market|1x2",
+   "match": "D1|2026-12-20|Union Berlin|Hoffenheim",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "D1",
+   "league_name": "Niemcy · Bundesliga",
+   "date": "2026-12-20",
+   "time": "16:30",
+   "ko": "2026-12-20T16:30+00:00",
+   "home": "Union Berlin",
+   "away": "Hoffenheim",
+   "side": "1",
+   "prob": 0.2823,
+   "odds": 3.7,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0444,
+   "grade": "few",
+   "added": "2026-12-11T05:57+00:00",
+   "status": "open",
+   "last_odds": 3.7
+  },
+  {
+   "id": "D1|2026-12-20|Schalke 04|M'gladbach|model|1x2",
+   "match": "D1|2026-12-20|Schalke 04|M'gladbach",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "D1",
+   "league_name": "Niemcy · Bundesliga",
+   "date": "2026-12-20",
+   "time": "18:30",
+   "ko": "2026-12-20T18:30+00:00",
+   "home": "Schalke 04",
+   "away": "M'gladbach",
+   "side": "2",
+   "prob": 0.3384,
+   "odds": 3.05,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0321,
+   "grade": "few",
+   "added": "2026-12-11T05:57+00:00",
+   "status": "open",
+   "last_odds": 3.05
+  },
+  {
+   "id": "D1|2026-12-20|Schalke 04|M'gladbach|market|1x2",
+   "match": "D1|2026-12-20|Schalke 04|M'gladbach",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "D1",
+   "league_name": "Niemcy · Bundesliga",
+   "date": "2026-12-20",
+   "time": "18:30",
+   "ko": "2026-12-20T18:30+00:00",
+   "home": "Schalke 04",
+   "away": "M'gladbach",
+   "side": "2",
+   "prob": 0.3384,
+   "odds": 3.05,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0321,
+   "grade": "few",
+   "added": "2026-12-11T05:57+00:00",
+   "status": "open",
+   "last_odds": 3.05
+  },
+  {
+   "id": "I1|2026-12-18|Frosinone|Lazio|market|1x2",
+   "match": "I1|2026-12-18|Frosinone|Lazio",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "I1",
+   "league_name": "Włochy · Serie A",
+   "date": "2026-12-18",
+   "time": "17:30",
+   "ko": "2026-12-18T17:30+00:00",
+   "home": "Frosinone",
+   "away": "Lazio",
+   "side": "X",
+   "prob": 0.2567,
+   "odds": 4.0,
+   "book": "Bet Victor",
+   "book_key": "betvictor",
+   "user_book": true,
+   "edge": 0.0266,
+   "grade": "watch",
+   "added": "2026-12-11T05:57+00:00",
+   "status": "open",
+   "last_odds": 4.0
   }
  ],
  "summary": {
@@ -40842,7 +40962,7 @@
   "model_x": {
    "settled": 526,
    "won": 108,
-   "open": 46,
+   "open": 48,
    "profit": -40.45,
    "roi": -0.0769,
    "clv": 0.0245
@@ -40858,11 +40978,11 @@
   "market_x": {
    "settled": 595,
    "won": 126,
-   "open": 29,
+   "open": 32,
    "profit": -52.13,
    "roi": -0.0876,
    "clv": 0.0207
   }
  },
- "updated": "2026-12-10T08:53+00:00"
+ "updated": "2026-12-11T05:57+00:00"
 }
