@@ -46,7 +46,7 @@
       margin: 0;
       background: var(--bg);
       color: var(--text);
-      font: 17px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      font: 19px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
       -webkit-tap-highlight-color: transparent;
     }
 
@@ -333,8 +333,8 @@
     .ts-bar .icon-btn { width: 40px; height: 40px; }
     .ts-bar .grow { flex: 1; }
     .ts-sheet {
-      zoom: calc(16 / 17); /* page text is 17px since v15; the sheet keeps its v14 size so the week still fits one screen */
-      padding: 14px 12px 12px;
+      zoom: calc(16 / 19); /* page text is 19px since v16 (largest size that keeps the layout); the sheet keeps its v14 size so the week still fits one screen */
+      padding: calc(14px * 19 / 16) calc(12px * 19 / 16) calc(12px * 19 / 16); /* = 14/12/12 px on screen after the zoom */
       border: 1px solid #dce2e9;
       border-radius: 14px;
       background: #ffffff;
@@ -363,7 +363,7 @@
     body.shot .ts { padding-top: 16px; }
     @media (max-width: 380px) {
       .ts { padding-left: 8px; padding-right: 8px; }
-      .ts-sheet { padding-left: 8px; padding-right: 8px; }
+      .ts-sheet { padding-left: calc(8px * 19 / 16); padding-right: calc(8px * 19 / 16); }
       .ts-table { font-size: 0.76rem; }
       .ts-table th, .ts-table td { padding-left: 2px; padding-right: 2px; }
     }
@@ -448,7 +448,7 @@
       <input id="import-file" type="file" accept="application/json,.json" hidden>
     </div>
 
-    <p class="muted version">Version 15 · 12/12/2026</p>
+    <p class="muted version">Version 16 · 12/12/2026</p>
   </main>
 
   <section id="ts" class="ts" hidden>
@@ -1078,7 +1078,9 @@
     }
 
     function renderSummary() {
-      $('week-title').textContent = `Week ${isoWeek(monday)} · ${rangeLabel(monday)}`;
+      const range = rangeLabel(monday).split(' '); // keep "7–13" in one piece when the title wraps (v16 bigger font)
+      const nb = document.createElement('span'); nb.style.whiteSpace = 'nowrap'; nb.textContent = range.shift();
+      $('week-title').replaceChildren(`Week ${isoWeek(monday)} · `, nb, range.length ? ' ' + range.join(' ') : '');
       const w = weekStats(monday);
       $('week-total').textContent = fmt(w.net);
       $('week-sub').textContent = w.days

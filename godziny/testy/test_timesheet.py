@@ -91,7 +91,7 @@ with sync_playwright() as p:
                 bad.append(f"{scheme}: sideways scroll on the Timesheet at {width} px")
             # the table must stay inside the card's padding (no column touching or crossing the edge)
             gap = pg.evaluate("""(() => { const s = document.querySelector('.ts-sheet'), t = document.querySelector('.ts-table');
-                const pad = parseFloat(getComputedStyle(s).paddingRight);
+                const pad = parseFloat(getComputedStyle(s).paddingRight) * (parseFloat(getComputedStyle(s).zoom) || 1);
                 return s.getBoundingClientRect().right - pad - t.getBoundingClientRect().right; })()""")
             if gap < -0.5:
                 bad.append(f"{scheme}: table sticks out of the card by {-gap:.1f} px at {width} px")

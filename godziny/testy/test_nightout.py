@@ -93,7 +93,7 @@ with sync_playwright() as p:
         for width in (390, 360):
             pg.set_viewport_size({"width": width, "height": 700})
             gap = pg.evaluate("""(() => { const s = document.querySelector('.ts-sheet'), t = document.querySelector('.ts-table');
-                return s.getBoundingClientRect().right - parseFloat(getComputedStyle(s).paddingRight) - t.getBoundingClientRect().right; })()""")
+                return s.getBoundingClientRect().right - parseFloat(getComputedStyle(s).paddingRight) * (parseFloat(getComputedStyle(s).zoom) || 1) - t.getBoundingClientRect().right; })()""")
             if gap < -0.5 or pg.evaluate("document.documentElement.scrollWidth") > width:
                 bad.append(f"{scheme}: Timesheet too wide with night outs at {width} px ({gap:.1f})")
             bottom = pg.evaluate("document.querySelector('.ts-sheet').getBoundingClientRect().bottom")
