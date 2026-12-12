@@ -25,6 +25,16 @@ with sync_playwright() as p:
         const z = parseFloat(getComputedStyle(s).zoom) || 1; return 19 * z; })()""")
     if abs(eff - 16) > 0.05:
         bad.append(f"Timesheet sheet should stay at 16 px, is {eff:.2f} px")
+    # week title: at most 2 lines (3 for a cross-month week, as in v14), never wider than the page, on small and normal phones, also for a cross-month week
+    for w in (360, 390):
+        for day in ("2026-12-12T10:00:00", "2026-12-03T10:00:00"):
+            pg2 = b.new_page(viewport={"width": w, "height": 700}); pg2.clock.set_fixed_time(day); pg2.goto(url)
+            n = pg2.evaluate("""(() => { const r = document.createRange(); r.selectNodeContents(document.getElementById('week-title'));
+                return new Set([...r.getClientRects()].map(x => Math.round(x.top))).size; })()""")
+            sw = pg2.evaluate("document.documentElement.scrollWidth")
+            if n > (3 if day.startswith('2026-12-03') else 2) or sw > w:
+                bad.append(f"week title at {w} px on {day[:10]}: {n} lines, page width {sw}")
+            pg2.close()
     b.close()
 shutil.rmtree(site)
 if bad:

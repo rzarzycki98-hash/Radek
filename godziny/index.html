@@ -1078,9 +1078,10 @@
     }
 
     function renderSummary() {
-      const range = rangeLabel(monday).split(' '); // keep "7–13" in one piece when the title wraps (v16 bigger font)
-      const nb = document.createElement('span'); nb.style.whiteSpace = 'nowrap'; nb.textContent = range.shift();
-      $('week-title').replaceChildren(`Week ${isoWeek(monday)} · `, nb, range.length ? ' ' + range.join(' ') : '');
+      // v16 bigger font: the date range stays on one line ("7–13 December"), only "Week 50 ·" / range may split
+      // a week across two months ("30 November – 6 December") may also split at the long dash
+      const parts = rangeLabel(monday).split(' – ').map(t => { const n = document.createElement('span'); n.style.whiteSpace = 'nowrap'; n.textContent = t; return n; });
+      $('week-title').replaceChildren(`Week ${isoWeek(monday)} · `, ...parts.flatMap((n, i) => i ? [' – ', n] : [n]));
       const w = weekStats(monday);
       $('week-total').textContent = fmt(w.net);
       $('week-sub').textContent = w.days
