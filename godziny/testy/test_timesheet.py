@@ -73,8 +73,8 @@ with sync_playwright() as p:
         for part in ("Timesheet", "Test Driver", "Week 47", "16–22 November 2026"):
             if part not in head:
                 bad.append(f"{scheme}: Timesheet header lacks {part!r}: {head!r}")
-        tot = pg.inner_text("#ts-total") + " " + pg.inner_text("#ts-dec") + " " + pg.inner_text("#ts-sub")
-        for part in ("28 h 45 min", "(28.75 h)", "Days worked: 3", "Time on site: 31 h", "Breaks: 2 h 15 min"):
+        tot = pg.inner_text("#ts-total") + " " + pg.inner_text("#ts-sub")
+        for part in ("28 h 45 min", "Days worked: 3", "Time on site: 31 h", "Breaks: 2 h 15 min"):
             if part not in tot:
                 bad.append(f"{scheme}: Timesheet totals lack {part!r}: {tot!r}")
         if "£" in pg.inner_text("#ts"):

@@ -46,7 +46,7 @@
       margin: 0;
       background: var(--bg);
       color: var(--text);
-      font: 16px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      font: 17px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
       -webkit-tap-highlight-color: transparent;
     }
 
@@ -333,6 +333,7 @@
     .ts-bar .icon-btn { width: 40px; height: 40px; }
     .ts-bar .grow { flex: 1; }
     .ts-sheet {
+      zoom: calc(16 / 17); /* page text is 17px since v15; the sheet keeps its v14 size so the week still fits one screen */
       padding: 14px 12px 12px;
       border: 1px solid #dce2e9;
       border-radius: 14px;
@@ -447,7 +448,7 @@
       <input id="import-file" type="file" accept="application/json,.json" hidden>
     </div>
 
-    <p class="muted version">Version 14 · 05/12/2026</p>
+    <p class="muted version">Version 15 · 12/12/2026</p>
   </main>
 
   <section id="ts" class="ts" hidden>
