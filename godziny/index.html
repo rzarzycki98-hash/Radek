@@ -46,7 +46,7 @@
       margin: 0;
       background: var(--bg);
       color: var(--text);
-      font: 19px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      font: 16px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
       -webkit-tap-highlight-color: transparent;
     }
 
@@ -333,28 +333,27 @@
     .ts-bar .icon-btn { width: 40px; height: 40px; }
     .ts-bar .grow { flex: 1; }
     .ts-sheet {
-      zoom: calc(16 / 19); /* page text is 19px since v16 (largest size that keeps the layout); the sheet keeps its v14 size so the week still fits one screen */
-      padding: calc(14px * 19 / 16) calc(12px * 19 / 16) calc(12px * 19 / 16); /* = 14/12/12 px on screen after the zoom */
+      padding: 14px 12px 12px;
       border: 1px solid #dce2e9;
       border-radius: 14px;
       background: #ffffff;
       color: #1b2430;
     }
     .ts-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
-    .ts-title { font-size: 1.3rem; font-weight: 700; }
-    .ts-name { font-weight: 600; text-align: right; overflow-wrap: anywhere; }
-    .ts-week { margin-top: 2px; color: #4a5566; font-size: 0.95rem; }
-    .ts-table { width: 100%; margin-top: 10px; border-collapse: collapse; font-size: 0.84rem; font-variant-numeric: tabular-nums; }
-    .ts-table th { padding: 6px 2px; border-bottom: 2px solid #1b2430; text-align: left; font-size: 0.8rem; }
+    .ts-title { font-size: 1.5rem; font-weight: 700; } /* v17: Timesheet text as big as the layout allows (title, name, totals +15%, table +4%/+10% on narrow phones) */
+    .ts-name { font-size: 1.15rem; font-weight: 600; text-align: right; overflow-wrap: anywhere; }
+    .ts-week { margin-top: 2px; color: #4a5566; font-size: 0.95rem; } /* not bigger: the week line would wrap at 360 px */
+    .ts-table { width: 100%; margin-top: 10px; border-collapse: collapse; font-size: 0.87rem; font-variant-numeric: tabular-nums; }
+    .ts-table th { padding: 6px 2px; border-bottom: 2px solid #1b2430; text-align: left; font-size: 0.83rem; }
     .ts-table td { padding: 8px 2px; border-bottom: 1px solid #dce2e9; white-space: nowrap; }
     .ts-table th:last-child, .ts-table td:last-child { text-align: right; }
     .ts-table td:first-child { font-weight: 600; }
     .ts-table .off td { color: #687384; }
     .ts-table .off td:first-child { color: #1b2430; }
     .ts-table sup { font-size: 0.7em; color: #687384; }
-    .ts-total { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-top: 12px; }
-    .ts-total .big { font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; }
-    .ts-sub { margin-top: 2px; color: #4a5566; font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+    .ts-total { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-top: 12px; font-size: 1.15rem; }
+    .ts-total .big { font-size: 1.72rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .ts-sub { margin-top: 2px; color: #4a5566; font-size: 0.98rem; font-variant-numeric: tabular-nums; }
     .ts-nights { margin-top: 14px; }
     .ts-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
     .ts-hint { margin-top: 8px; }
@@ -363,8 +362,9 @@
     body.shot .ts { padding-top: 16px; }
     @media (max-width: 380px) {
       .ts { padding-left: 8px; padding-right: 8px; }
-      .ts-sheet { padding-left: calc(8px * 19 / 16); padding-right: calc(8px * 19 / 16); }
-      .ts-table { font-size: 0.76rem; }
+      .ts-sheet { padding-left: 8px; padding-right: 8px; }
+      .ts-table { font-size: 0.83rem; }
+      .ts-table th { font-size: 0.8rem; }
       .ts-table th, .ts-table td { padding-left: 2px; padding-right: 2px; }
     }
   </style>
@@ -448,7 +448,7 @@
       <input id="import-file" type="file" accept="application/json,.json" hidden>
     </div>
 
-    <p class="muted version">Version 16 · 12/12/2026</p>
+    <p class="muted version">Version 17 · 12/12/2026</p>
   </main>
 
   <section id="ts" class="ts" hidden>
@@ -1078,10 +1078,7 @@
     }
 
     function renderSummary() {
-      // v16 bigger font: the date range stays on one line ("7–13 December"), only "Week 50 ·" / range may split
-      // a week across two months ("30 November – 6 December") may also split at the long dash
-      const parts = rangeLabel(monday).split(' – ').map(t => { const n = document.createElement('span'); n.style.whiteSpace = 'nowrap'; n.textContent = t; return n; });
-      $('week-title').replaceChildren(`Week ${isoWeek(monday)} · `, ...parts.flatMap((n, i) => i ? [' – ', n] : [n]));
+      $('week-title').textContent = `Week ${isoWeek(monday)} · ${rangeLabel(monday)}`;
       const w = weekStats(monday);
       $('week-total').textContent = fmt(w.net);
       $('week-sub').textContent = w.days
