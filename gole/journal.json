@@ -25749,8 +25749,9 @@
    "edge": 0.1201,
    "grade": "few",
    "added": "2026-11-18T17:19+00:00",
-   "status": "open",
-   "last_odds": 2.63
+   "status": "void",
+   "last_odds": 2.63,
+   "profit": 0.0
   },
   {
    "id": "RUS|2026-11-21|Akron Togliatti|Fakel Voronezh|model|1x2",
@@ -25773,8 +25774,9 @@
    "edge": 0.0609,
    "grade": "few",
    "added": "2026-11-18T17:19+00:00",
-   "status": "open",
-   "last_odds": 3.93
+   "status": "void",
+   "last_odds": 3.93,
+   "profit": 0.0
   },
   {
    "id": "RUS|2026-11-21|Rubin Kazan|Zenit|model",
@@ -25797,8 +25799,9 @@
    "edge": 0.0356,
    "grade": null,
    "added": "2026-11-18T17:19+00:00",
-   "status": "open",
-   "last_odds": 1.89
+   "status": "void",
+   "last_odds": 1.89,
+   "profit": 0.0
   },
   {
    "id": "RUS|2026-11-21|Rubin Kazan|Zenit|model|1x2",
@@ -25821,8 +25824,9 @@
    "edge": 0.1296,
    "grade": "few",
    "added": "2026-11-18T17:19+00:00",
-   "status": "open",
-   "last_odds": 4.12
+   "status": "void",
+   "last_odds": 4.12,
+   "profit": 0.0
   },
   {
    "id": "RUS|2026-11-21|CSKA Moscow|Akhmat Grozny|model|1x2",
@@ -25845,8 +25849,9 @@
    "edge": 0.0491,
    "grade": "few",
    "added": "2026-11-18T17:19+00:00",
-   "status": "open",
-   "last_odds": 4.03
+   "status": "void",
+   "last_odds": 4.03,
+   "profit": 0.0
   },
   {
    "id": "RUS|2026-11-22|Dynamo Moscow|Krasnodar|model|1x2",
@@ -36493,7 +36498,7 @@
    "grade": "watch",
    "added": "2026-11-30T08:38+00:00",
    "status": "open",
-   "last_odds": 9.0
+   "last_odds": 7.5
   },
   {
    "id": "SP1|2026-12-13|Ath Madrid|Valencia|market|1x2",
@@ -36517,7 +36522,7 @@
    "grade": "watch",
    "added": "2026-11-30T08:38+00:00",
    "status": "open",
-   "last_odds": 9.0
+   "last_odds": 7.5
   },
   {
    "id": "P1|2026-12-04|Sp Lisbon|Maritimo|model|1x2",
@@ -37568,7 +37573,7 @@
    "grade": "few",
    "added": "2026-12-04T01:11+00:00",
    "status": "open",
-   "last_odds": 3.75
+   "last_odds": 3.55
   },
   {
    "id": "D1|2026-12-13|Hoffenheim|Bayern Munich|market|1x2",
@@ -37592,7 +37597,7 @@
    "grade": "few",
    "added": "2026-12-04T01:11+00:00",
    "status": "open",
-   "last_odds": 3.75
+   "last_odds": 3.55
   },
   {
    "id": "SP1|2026-12-13|Real Madrid|Osasuna|model|1x2",
@@ -37616,7 +37621,7 @@
    "grade": "watch",
    "added": "2026-12-04T01:11+00:00",
    "status": "open",
-   "last_odds": 16.0
+   "last_odds": 17.0
   },
   {
    "id": "SP1|2026-12-13|Real Madrid|Osasuna|market|1x2",
@@ -37640,7 +37645,7 @@
    "grade": "watch",
    "added": "2026-12-04T01:11+00:00",
    "status": "open",
-   "last_odds": 16.0
+   "last_odds": 17.0
   },
   {
    "id": "P1|2026-12-05|Nacional|Benfica|model|1x2",
@@ -38864,7 +38869,7 @@
    "grade": "no",
    "added": "2026-12-05T07:58+00:00",
    "status": "open",
-   "last_odds": 4.2
+   "last_odds": 4.0
   },
   {
    "id": "E0|2026-12-13|Coventry|Aston Villa|model|1x2",
@@ -38888,7 +38893,7 @@
    "grade": "no",
    "added": "2026-12-05T07:58+00:00",
    "status": "open",
-   "last_odds": 3.6
+   "last_odds": 4.0
   },
   {
    "id": "E0|2026-12-13|Crystal Palace|Man United|model|1x2",
@@ -38936,7 +38941,7 @@
    "grade": "no",
    "added": "2026-12-05T07:58+00:00",
    "status": "open",
-   "last_odds": 4.7
+   "last_odds": 4.5
   },
   {
    "id": "SC0|2026-12-05|Celtic|St Johnstone|model",
@@ -39488,7 +39493,7 @@
    "grade": "no",
    "added": "2026-12-06T01:45+00:00",
    "status": "open",
-   "last_odds": 4.7
+   "last_odds": 4.5
   },
   {
    "id": "E0|2026-12-19|Man City|Hull|model|1x2",
@@ -39592,7 +39597,7 @@
    "grade": "watch",
    "added": "2026-12-06T01:45+00:00",
    "status": "open",
-   "last_odds": 3.7
+   "last_odds": 3.5
   },
   {
    "id": "I1|2026-12-14|Juventus|Monza|model|1x2",
@@ -40660,7 +40665,7 @@
    "grade": "few",
    "added": "2026-12-09T17:59+00:00",
    "status": "open",
-   "last_odds": 5.6
+   "last_odds": 5.0
   },
   {
    "id": "D1|2026-12-19|Leverkusen|Ein Frankfurt|market|1x2",
@@ -40684,7 +40689,7 @@
    "grade": "few",
    "added": "2026-12-09T17:59+00:00",
    "status": "open",
-   "last_odds": 5.6
+   "last_odds": 5.0
   },
   {
    "id": "T1|2026-12-14|Gaziantep|Besiktas|model|1x2",
@@ -40852,7 +40857,7 @@
    "grade": "few",
    "added": "2026-12-11T05:57+00:00",
    "status": "open",
-   "last_odds": 3.65
+   "last_odds": 3.7
   },
   {
    "id": "D1|2026-12-20|Union Berlin|Hoffenheim|market|1x2",
@@ -40876,7 +40881,7 @@
    "grade": "few",
    "added": "2026-12-11T05:57+00:00",
    "status": "open",
-   "last_odds": 3.65
+   "last_odds": 3.7
   },
   {
    "id": "D1|2026-12-20|Schalke 04|M'gladbach|model|1x2",
@@ -40948,7 +40953,7 @@
    "grade": "watch",
    "added": "2026-12-11T05:57+00:00",
    "status": "open",
-   "last_odds": 3.9
+   "last_odds": 4.0
   },
   {
    "id": "E0|2026-12-12|Fulham|Brentford|model|1x2",
@@ -41044,7 +41049,7 @@
    "grade": "no",
    "added": "2026-12-12T01:36+00:00",
    "status": "open",
-   "last_odds": 3.86
+   "last_odds": 3.96
   },
   {
    "id": "E0|2026-12-13|Coventry|Aston Villa|market|1x2",
@@ -41068,7 +41073,7 @@
    "grade": "no",
    "added": "2026-12-12T01:36+00:00",
    "status": "open",
-   "last_odds": 3.75
+   "last_odds": 3.6
   },
   {
    "id": "E1|2026-12-12|Stoke|West Brom|model",
@@ -41956,7 +41961,7 @@
    "grade": "no",
    "added": "2026-12-12T01:36+00:00",
    "status": "open",
-   "last_odds": 3.85
+   "last_odds": 3.5
   },
   {
    "id": "T1|2026-12-18|Amedspor|Goztep|market|1x2",
@@ -41980,7 +41985,7 @@
    "grade": "no",
    "added": "2026-12-12T01:36+00:00",
    "status": "open",
-   "last_odds": 3.85
+   "last_odds": 3.5
   },
   {
    "id": "G1|2026-12-12|Iraklis|Aris|market",
@@ -42341,6 +42346,510 @@
    "added": "2026-12-12T01:36+00:00",
    "status": "open",
    "last_odds": 9.0
+  },
+  {
+   "id": "E0|2026-12-13|Brighton|Everton|market|1x2",
+   "match": "E0|2026-12-13|Brighton|Everton",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "E0",
+   "league_name": "Anglia · Premier League",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "ko": "2026-12-13T14:00+00:00",
+   "home": "Brighton",
+   "away": "Everton",
+   "side": "2",
+   "prob": 0.2065,
+   "odds": 5.0,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.0327,
+   "grade": "no",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 5.0
+  },
+  {
+   "id": "E0|2026-12-19|Bournemouth|Coventry|model|1x2",
+   "match": "E0|2026-12-19|Bournemouth|Coventry",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "E0",
+   "league_name": "Anglia · Premier League",
+   "date": "2026-12-19",
+   "time": "15:00",
+   "ko": "2026-12-19T15:00+00:00",
+   "home": "Bournemouth",
+   "away": "Coventry",
+   "side": "2",
+   "prob": 0.148,
+   "odds": 7.0,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0361,
+   "grade": "no",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 7.0
+  },
+  {
+   "id": "E0|2026-12-19|Man City|Hull|market|1x2",
+   "match": "E0|2026-12-19|Man City|Hull",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "E0",
+   "league_name": "Anglia · Premier League",
+   "date": "2026-12-19",
+   "time": "15:00",
+   "ko": "2026-12-19T15:00+00:00",
+   "home": "Man City",
+   "away": "Hull",
+   "side": "2",
+   "prob": 0.0824,
+   "odds": 12.5,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0298,
+   "grade": "no",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 12.5
+  },
+  {
+   "id": "E0|2026-12-26|Ipswich|Brentford|model|1x2",
+   "match": "E0|2026-12-26|Ipswich|Brentford",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "E0",
+   "league_name": "Anglia · Premier League",
+   "date": "2026-12-26",
+   "time": "15:00",
+   "ko": "2026-12-26T15:00+00:00",
+   "home": "Ipswich",
+   "away": "Brentford",
+   "side": "1",
+   "prob": 0.2384,
+   "odds": 4.4,
+   "book": "Ladbrokes",
+   "book_key": "ladbrokes_uk",
+   "user_book": true,
+   "edge": 0.049,
+   "grade": "no",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 4.4
+  },
+  {
+   "id": "E0|2026-12-26|Fulham|Brighton|model|1x2",
+   "match": "E0|2026-12-26|Fulham|Brighton",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "E0",
+   "league_name": "Anglia · Premier League",
+   "date": "2026-12-26",
+   "time": "15:00",
+   "ko": "2026-12-26T15:00+00:00",
+   "home": "Fulham",
+   "away": "Brighton",
+   "side": "1",
+   "prob": 0.2669,
+   "odds": 4.0,
+   "book": "Ladbrokes",
+   "book_key": "ladbrokes_uk",
+   "user_book": true,
+   "edge": 0.0676,
+   "grade": "no",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 4.0
+  },
+  {
+   "id": "D1|2026-12-13|Mainz|Freiburg|model",
+   "match": "D1|2026-12-13|Mainz|Freiburg",
+   "strategy": "model",
+   "mkt": "ou",
+   "league": "D1",
+   "league_name": "Niemcy · Bundesliga",
+   "date": "2026-12-13",
+   "time": "14:30",
+   "ko": "2026-12-13T14:30+00:00",
+   "home": "Mainz",
+   "away": "Freiburg",
+   "side": "Under",
+   "prob": 0.509,
+   "odds": 2.1,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.0689,
+   "grade": "few",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 2.1
+  },
+  {
+   "id": "D1|2026-12-13|Mainz|Freiburg|market",
+   "match": "D1|2026-12-13|Mainz|Freiburg",
+   "strategy": "market",
+   "mkt": "ou",
+   "league": "D1",
+   "league_name": "Niemcy · Bundesliga",
+   "date": "2026-12-13",
+   "time": "14:30",
+   "ko": "2026-12-13T14:30+00:00",
+   "home": "Mainz",
+   "away": "Freiburg",
+   "side": "Under",
+   "prob": 0.509,
+   "odds": 2.1,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.0689,
+   "grade": "few",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 2.1
+  },
+  {
+   "id": "I1|2026-12-13|Lazio|Roma|model|1x2",
+   "match": "I1|2026-12-13|Lazio|Roma",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "I1",
+   "league_name": "Włochy · Serie A",
+   "date": "2026-12-13",
+   "time": "11:30",
+   "ko": "2026-12-13T11:30+00:00",
+   "home": "Lazio",
+   "away": "Roma",
+   "side": "1",
+   "prob": 0.2956,
+   "odds": 3.6,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.064,
+   "grade": "watch",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 3.6
+  },
+  {
+   "id": "I1|2026-12-13|Inter|Torino|model|1x2",
+   "match": "I1|2026-12-13|Inter|Torino",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "I1",
+   "league_name": "Włochy · Serie A",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "ko": "2026-12-13T14:00+00:00",
+   "home": "Inter",
+   "away": "Torino",
+   "side": "2",
+   "prob": 0.0948,
+   "odds": 11.0,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.0427,
+   "grade": "watch",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 11.0
+  },
+  {
+   "id": "I1|2026-12-13|Inter|Torino|market|1x2",
+   "match": "I1|2026-12-13|Inter|Torino",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "I1",
+   "league_name": "Włochy · Serie A",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "ko": "2026-12-13T14:00+00:00",
+   "home": "Inter",
+   "away": "Torino",
+   "side": "2",
+   "prob": 0.0948,
+   "odds": 11.0,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.0427,
+   "grade": "watch",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 11.0
+  },
+  {
+   "id": "SP1|2026-12-13|Ath Madrid|Valencia|market",
+   "match": "SP1|2026-12-13|Ath Madrid|Valencia",
+   "strategy": "market",
+   "mkt": "ou",
+   "league": "SP1",
+   "league_name": "Hiszpania · LaLiga",
+   "date": "2026-12-13",
+   "time": "13:00",
+   "ko": "2026-12-13T13:00+00:00",
+   "home": "Ath Madrid",
+   "away": "Valencia",
+   "side": "Under",
+   "prob": 0.4659,
+   "odds": 2.2,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.0249,
+   "grade": "few",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 2.2
+  },
+  {
+   "id": "SP1|2026-12-20|Vallecano|Malaga|market|1x2",
+   "match": "SP1|2026-12-20|Vallecano|Malaga",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "SP1",
+   "league_name": "Hiszpania · LaLiga",
+   "date": "2026-12-20",
+   "time": "13:00",
+   "ko": "2026-12-20T13:00+00:00",
+   "home": "Vallecano",
+   "away": "Malaga",
+   "side": "2",
+   "prob": 0.1925,
+   "odds": 5.3,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.02,
+   "grade": "watch",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 5.3
+  },
+  {
+   "id": "F1|2026-12-13|Lyon|Marseille|model|1x2",
+   "match": "F1|2026-12-13|Lyon|Marseille",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "F1",
+   "league_name": "Francja · Ligue 1",
+   "date": "2026-12-13",
+   "time": "19:45",
+   "ko": "2026-12-13T19:45+00:00",
+   "home": "Lyon",
+   "away": "Marseille",
+   "side": "X",
+   "prob": 0.2813,
+   "odds": 3.75,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.0549,
+   "grade": "few",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 3.75
+  },
+  {
+   "id": "F1|2026-12-13|Lyon|Marseille|market|1x2",
+   "match": "F1|2026-12-13|Lyon|Marseille",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "F1",
+   "league_name": "Francja · Ligue 1",
+   "date": "2026-12-13",
+   "time": "19:45",
+   "ko": "2026-12-13T19:45+00:00",
+   "home": "Lyon",
+   "away": "Marseille",
+   "side": "X",
+   "prob": 0.2813,
+   "odds": 3.75,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.0549,
+   "grade": "few",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 3.75
+  },
+  {
+   "id": "T1|2026-12-13|Kocaelispor|Genclerbirligi|market",
+   "match": "T1|2026-12-13|Kocaelispor|Genclerbirligi",
+   "strategy": "market",
+   "mkt": "ou",
+   "league": "T1",
+   "league_name": "Turcja · Süper Lig",
+   "date": "2026-12-13",
+   "time": "10:30",
+   "ko": "2026-12-13T10:30+00:00",
+   "home": "Kocaelispor",
+   "away": "Genclerbirligi",
+   "side": "Under",
+   "prob": 0.5416,
+   "odds": 1.9,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.029,
+   "grade": "few",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 1.9
+  },
+  {
+   "id": "T1|2026-12-19|Konyaspor|Eyupspor|model|1x2",
+   "match": "T1|2026-12-19|Konyaspor|Eyupspor",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "T1",
+   "league_name": "Turcja · Süper Lig",
+   "date": "2026-12-19",
+   "time": "10:30",
+   "ko": "2026-12-19T10:30+00:00",
+   "home": "Konyaspor",
+   "away": "Eyupspor",
+   "side": "2",
+   "prob": 0.1428,
+   "odds": 8.0,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.1424,
+   "grade": "no",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 8.0
+  },
+  {
+   "id": "T1|2026-12-19|Konyaspor|Eyupspor|market|1x2",
+   "match": "T1|2026-12-19|Konyaspor|Eyupspor",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "T1",
+   "league_name": "Turcja · Süper Lig",
+   "date": "2026-12-19",
+   "time": "10:30",
+   "ko": "2026-12-19T10:30+00:00",
+   "home": "Konyaspor",
+   "away": "Eyupspor",
+   "side": "2",
+   "prob": 0.1428,
+   "odds": 8.0,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.1424,
+   "grade": "no",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 8.0
+  },
+  {
+   "id": "T1|2026-12-19|Buyuksehyr|Erzurumspor|model|1x2",
+   "match": "T1|2026-12-19|Buyuksehyr|Erzurumspor",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "T1",
+   "league_name": "Turcja · Süper Lig",
+   "date": "2026-12-19",
+   "time": "13:00",
+   "ko": "2026-12-19T13:00+00:00",
+   "home": "Buyuksehyr",
+   "away": "Erzurumspor",
+   "side": "2",
+   "prob": 0.2173,
+   "odds": 5.0,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0864,
+   "grade": "no",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 5.0
+  },
+  {
+   "id": "T1|2026-12-19|Buyuksehyr|Erzurumspor|market|1x2",
+   "match": "T1|2026-12-19|Buyuksehyr|Erzurumspor",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "T1",
+   "league_name": "Turcja · Süper Lig",
+   "date": "2026-12-19",
+   "time": "13:00",
+   "ko": "2026-12-19T13:00+00:00",
+   "home": "Buyuksehyr",
+   "away": "Erzurumspor",
+   "side": "2",
+   "prob": 0.2173,
+   "odds": 5.0,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0864,
+   "grade": "no",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 5.0
+  },
+  {
+   "id": "T1|2026-12-19|Galatasaray|Alanyaspor|model|1x2",
+   "match": "T1|2026-12-19|Galatasaray|Alanyaspor",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "T1",
+   "league_name": "Turcja · Süper Lig",
+   "date": "2026-12-19",
+   "time": "16:00",
+   "ko": "2026-12-19T16:00+00:00",
+   "home": "Galatasaray",
+   "away": "Alanyaspor",
+   "side": "2",
+   "prob": 0.0905,
+   "odds": 12.0,
+   "book": "William Hill",
+   "book_key": "williamhill",
+   "user_book": false,
+   "edge": 0.0859,
+   "grade": "no",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 12.0
+  },
+  {
+   "id": "T1|2026-12-19|Galatasaray|Alanyaspor|market|1x2",
+   "match": "T1|2026-12-19|Galatasaray|Alanyaspor",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "T1",
+   "league_name": "Turcja · Süper Lig",
+   "date": "2026-12-19",
+   "time": "16:00",
+   "ko": "2026-12-19T16:00+00:00",
+   "home": "Galatasaray",
+   "away": "Alanyaspor",
+   "side": "2",
+   "prob": 0.0905,
+   "odds": 12.0,
+   "book": "William Hill",
+   "book_key": "williamhill",
+   "user_book": false,
+   "edge": 0.0859,
+   "grade": "no",
+   "added": "2026-12-13T08:41+00:00",
+   "status": "open",
+   "last_odds": 12.0
   }
  ],
  "summary": {
@@ -42355,7 +42864,7 @@
   "model_x": {
    "settled": 526,
    "won": 108,
-   "open": 72,
+   "open": 77,
    "profit": -40.45,
    "roi": -0.0769,
    "clv": 0.0245
@@ -42363,7 +42872,7 @@
   "market_ou": {
    "settled": 106,
    "won": 47,
-   "open": 7,
+   "open": 10,
    "profit": -9.56,
    "roi": -0.0902,
    "clv": -0.0059
@@ -42371,11 +42880,11 @@
   "market_x": {
    "settled": 595,
    "won": 126,
-   "open": 57,
+   "open": 65,
    "profit": -52.13,
    "roi": -0.0876,
    "clv": 0.0207
   }
  },
- "updated": "2026-12-12T01:36+00:00"
+ "updated": "2026-12-13T08:41+00:00"
 }
