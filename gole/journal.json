@@ -44193,6 +44193,78 @@
    "added": "2026-12-15T19:38+00:00",
    "status": "open",
    "last_odds": 3.95
+  },
+  {
+   "id": "G1|2026-12-19|Volos NFC|Levadeiakos|market|1x2",
+   "match": "G1|2026-12-19|Volos NFC|Levadeiakos",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "G1",
+   "league_name": "Grecja · Super League",
+   "date": "2026-12-19",
+   "time": "15:00",
+   "ko": "2026-12-19T15:00+00:00",
+   "home": "Volos NFC",
+   "away": "Levadeiakos",
+   "side": "2",
+   "prob": 0.388,
+   "odds": 2.63,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0204,
+   "grade": "watch",
+   "added": "2026-12-16T09:13+00:00",
+   "status": "open",
+   "last_odds": 2.63
+  },
+  {
+   "id": "JPN|2026-12-16|Kashima Antlers|Machida|model|1x2",
+   "match": "JPN|2026-12-16|Kashima Antlers|Machida",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "JPN",
+   "league_name": "Japonia · J1 League",
+   "date": "2026-12-16",
+   "time": "10:00",
+   "ko": "2026-12-16T10:00+00:00",
+   "home": "Kashima Antlers",
+   "away": "Machida",
+   "side": "2",
+   "prob": 0.3963,
+   "odds": 2.75,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.0898,
+   "grade": "no",
+   "added": "2026-12-16T09:13+00:00",
+   "status": "open",
+   "last_odds": 2.75
+  },
+  {
+   "id": "JPN|2026-12-16|Kashima Antlers|Machida|market|1x2",
+   "match": "JPN|2026-12-16|Kashima Antlers|Machida",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "JPN",
+   "league_name": "Japonia · J1 League",
+   "date": "2026-12-16",
+   "time": "10:00",
+   "ko": "2026-12-16T10:00+00:00",
+   "home": "Kashima Antlers",
+   "away": "Machida",
+   "side": "2",
+   "prob": 0.3963,
+   "odds": 2.75,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.0898,
+   "grade": "no",
+   "added": "2026-12-16T09:13+00:00",
+   "status": "open",
+   "last_odds": 2.75
   }
  ],
  "summary": {
@@ -44207,7 +44279,7 @@
   "model_x": {
    "settled": 579,
    "won": 117,
-   "open": 38,
+   "open": 39,
    "profit": -51.9,
    "roi": -0.0896,
    "clv": 0.0275
@@ -44223,11 +44295,11 @@
   "market_x": {
    "settled": 647,
    "won": 136,
-   "open": 25,
+   "open": 27,
    "profit": -55.85,
    "roi": -0.0863,
    "clv": 0.0237
   }
  },
- "updated": "2026-12-15T19:38+00:00"
+ "updated": "2026-12-16T09:13+00:00"
 }
