@@ -40980,7 +40980,7 @@
    "grade": "watch",
    "added": "2026-12-10T08:53+00:00",
    "status": "open",
-   "last_odds": 3.55
+   "last_odds": 3.7
   },
   {
    "id": "I1|2026-12-19|Roma|Juventus|market|1x2",
@@ -41004,7 +41004,7 @@
    "grade": "watch",
    "added": "2026-12-10T08:53+00:00",
    "status": "open",
-   "last_odds": 3.55
+   "last_odds": 3.7
   },
   {
    "id": "SP1|2026-12-19|Barcelona|Sociedad|model|1x2",
@@ -41172,7 +41172,7 @@
    "grade": "watch",
    "added": "2026-12-11T05:57+00:00",
    "status": "open",
-   "last_odds": 4.0
+   "last_odds": 3.8
   },
   {
    "id": "E0|2026-12-12|Fulham|Brentford|model|1x2",
@@ -43248,7 +43248,7 @@
    "grade": "no",
    "added": "2026-12-13T08:41+00:00",
    "status": "open",
-   "last_odds": 5.0
+   "last_odds": 5.4
   },
   {
    "id": "T1|2026-12-19|Buyuksehyr|Erzurumspor|market|1x2",
@@ -43272,7 +43272,7 @@
    "grade": "no",
    "added": "2026-12-13T08:41+00:00",
    "status": "open",
-   "last_odds": 5.0
+   "last_odds": 5.4
   },
   {
    "id": "T1|2026-12-19|Galatasaray|Alanyaspor|model|1x2",
@@ -43759,8 +43759,12 @@
    "edge": 0.0431,
    "grade": "watch",
    "added": "2026-12-14T03:50+00:00",
-   "status": "open",
-   "last_odds": 6.5
+   "status": "lost",
+   "last_odds": 6.5,
+   "score": "0:3",
+   "profit": -1.0,
+   "close_odds": 6.5,
+   "clv": 3.4737
   },
   {
    "id": "G1|2026-12-16|Atromitos|AEK|market|1x2",
@@ -43783,8 +43787,12 @@
    "edge": 0.0204,
    "grade": "watch",
    "added": "2026-12-14T03:50+00:00",
-   "status": "open",
-   "last_odds": 6.5
+   "status": "lost",
+   "last_odds": 6.5,
+   "score": "0:3",
+   "profit": -1.0,
+   "close_odds": 6.5,
+   "clv": 3.4737
   },
   {
    "id": "E0|2026-12-21|Chelsea|Aston Villa|model|1x2",
@@ -43855,8 +43863,12 @@
    "edge": 0.0333,
    "grade": "few",
    "added": "2026-12-15T19:38+00:00",
-   "status": "open",
-   "last_odds": 2.15
+   "status": "won",
+   "last_odds": 2.15,
+   "score": "1:0",
+   "profit": 1.15,
+   "close_odds": 1.95,
+   "clv": 0.0236
   },
   {
    "id": "E2|2026-12-15|Doncaster|Oxford|market",
@@ -43879,8 +43891,12 @@
    "edge": 0.0333,
    "grade": "few",
    "added": "2026-12-15T19:38+00:00",
-   "status": "open",
-   "last_odds": 2.15
+   "status": "won",
+   "last_odds": 2.15,
+   "score": "1:0",
+   "profit": 1.15,
+   "close_odds": 1.95,
+   "clv": 0.0236
   },
   {
    "id": "E2|2026-12-15|Peterboro|Notts County|model|1x2",
@@ -43903,8 +43919,12 @@
    "edge": 0.1053,
    "grade": "watch",
    "added": "2026-12-15T19:38+00:00",
-   "status": "open",
-   "last_odds": 3.0
+   "status": "won",
+   "last_odds": 3.0,
+   "score": "1:4",
+   "profit": 2.0,
+   "close_odds": 2.45,
+   "clv": 0.1137
   },
   {
    "id": "E2|2026-12-15|Peterboro|Notts County|market|1x2",
@@ -43927,8 +43947,12 @@
    "edge": 0.1053,
    "grade": "watch",
    "added": "2026-12-15T19:38+00:00",
-   "status": "open",
-   "last_odds": 3.0
+   "status": "won",
+   "last_odds": 3.0,
+   "score": "1:4",
+   "profit": 2.0,
+   "close_odds": 2.45,
+   "clv": 0.1137
   },
   {
    "id": "E3|2026-12-17|Crewe|Salford|model|1x2",
@@ -44265,41 +44289,89 @@
    "added": "2026-12-16T09:13+00:00",
    "status": "open",
    "last_odds": 2.75
+  },
+  {
+   "id": "T1|2026-12-21|Trabzonspor|Kocaelispor|model|1x2",
+   "match": "T1|2026-12-21|Trabzonspor|Kocaelispor",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "T1",
+   "league_name": "Turcja · Süper Lig",
+   "date": "2026-12-21",
+   "time": "17:00",
+   "ko": "2026-12-21T17:00+00:00",
+   "home": "Trabzonspor",
+   "away": "Kocaelispor",
+   "side": "2",
+   "prob": 0.1556,
+   "odds": 7.0,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.089,
+   "grade": "no",
+   "added": "2026-12-16T21:11+00:00",
+   "status": "open",
+   "last_odds": 7.0
+  },
+  {
+   "id": "T1|2026-12-21|Trabzonspor|Kocaelispor|market|1x2",
+   "match": "T1|2026-12-21|Trabzonspor|Kocaelispor",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "T1",
+   "league_name": "Turcja · Süper Lig",
+   "date": "2026-12-21",
+   "time": "17:00",
+   "ko": "2026-12-21T17:00+00:00",
+   "home": "Trabzonspor",
+   "away": "Kocaelispor",
+   "side": "2",
+   "prob": 0.1556,
+   "odds": 7.0,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.089,
+   "grade": "no",
+   "added": "2026-12-16T21:11+00:00",
+   "status": "open",
+   "last_odds": 7.0
   }
  ],
  "summary": {
   "model_ou": {
-   "settled": 159,
-   "won": 69,
-   "open": 4,
-   "profit": -11.7,
-   "roi": -0.0736,
-   "clv": -0.0209
+   "settled": 160,
+   "won": 70,
+   "open": 3,
+   "profit": -10.55,
+   "roi": -0.0659,
+   "clv": -0.0207
   },
   "model_x": {
-   "settled": 579,
-   "won": 117,
-   "open": 39,
-   "profit": -51.9,
-   "roi": -0.0896,
-   "clv": 0.0275
+   "settled": 581,
+   "won": 118,
+   "open": 38,
+   "profit": -50.9,
+   "roi": -0.0876,
+   "clv": 0.0336
   },
   "market_ou": {
-   "settled": 116,
-   "won": 51,
-   "open": 4,
-   "profit": -11.2,
-   "roi": -0.0966,
-   "clv": -0.0055
+   "settled": 117,
+   "won": 52,
+   "open": 3,
+   "profit": -10.05,
+   "roi": -0.0859,
+   "clv": -0.0053
   },
   "market_x": {
-   "settled": 647,
-   "won": 136,
-   "open": 27,
-   "profit": -55.85,
-   "roi": -0.0863,
-   "clv": 0.0237
+   "settled": 649,
+   "won": 137,
+   "open": 26,
+   "profit": -54.85,
+   "roi": -0.0845,
+   "clv": 0.0291
   }
  },
- "updated": "2026-12-16T09:13+00:00"
+ "updated": "2026-12-16T21:11+00:00"
 }
