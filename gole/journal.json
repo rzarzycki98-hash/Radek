@@ -40876,7 +40876,7 @@
    "grade": "few",
    "added": "2026-12-09T17:59+00:00",
    "status": "open",
-   "last_odds": 5.0
+   "last_odds": 5.4
   },
   {
    "id": "D1|2026-12-19|Leverkusen|Ein Frankfurt|market|1x2",
@@ -40900,7 +40900,7 @@
    "grade": "few",
    "added": "2026-12-09T17:59+00:00",
    "status": "open",
-   "last_odds": 5.0
+   "last_odds": 5.4
   },
   {
    "id": "T1|2026-12-14|Gaziantep|Besiktas|model|1x2",
@@ -41076,7 +41076,7 @@
    "grade": "few",
    "added": "2026-12-11T05:57+00:00",
    "status": "open",
-   "last_odds": 3.7
+   "last_odds": 3.85
   },
   {
    "id": "D1|2026-12-20|Union Berlin|Hoffenheim|market|1x2",
@@ -41100,7 +41100,7 @@
    "grade": "few",
    "added": "2026-12-11T05:57+00:00",
    "status": "open",
-   "last_odds": 3.7
+   "last_odds": 3.85
   },
   {
    "id": "D1|2026-12-20|Schalke 04|M'gladbach|model|1x2",
@@ -44337,6 +44337,102 @@
    "added": "2026-12-16T21:11+00:00",
    "status": "open",
    "last_odds": 7.0
+  },
+  {
+   "id": "D2|2026-12-18|Nurnberg|Osnabruck|market|1x2",
+   "match": "D2|2026-12-18|Nurnberg|Osnabruck",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "D2",
+   "league_name": "Niemcy · 2. Bundesliga",
+   "date": "2026-12-18",
+   "time": "17:30",
+   "ko": "2026-12-18T17:30+00:00",
+   "home": "Nurnberg",
+   "away": "Osnabruck",
+   "side": "2",
+   "prob": 0.2442,
+   "odds": 4.25,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.038,
+   "grade": "no",
+   "added": "2026-12-17T06:03+00:00",
+   "status": "open",
+   "last_odds": 4.25
+  },
+  {
+   "id": "D2|2026-12-20|Heidenheim|Braunschweig|model|1x2",
+   "match": "D2|2026-12-20|Heidenheim|Braunschweig",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "D2",
+   "league_name": "Niemcy · 2. Bundesliga",
+   "date": "2026-12-20",
+   "time": "12:30",
+   "ko": "2026-12-20T12:30+00:00",
+   "home": "Heidenheim",
+   "away": "Braunschweig",
+   "side": "2",
+   "prob": 0.244,
+   "odds": 4.35,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0615,
+   "grade": "no",
+   "added": "2026-12-17T06:03+00:00",
+   "status": "open",
+   "last_odds": 4.35
+  },
+  {
+   "id": "D2|2026-12-20|Hannover|Kaiserslautern|market|1x2",
+   "match": "D2|2026-12-20|Hannover|Kaiserslautern",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "D2",
+   "league_name": "Niemcy · 2. Bundesliga",
+   "date": "2026-12-20",
+   "time": "12:30",
+   "ko": "2026-12-20T12:30+00:00",
+   "home": "Hannover",
+   "away": "Kaiserslautern",
+   "side": "2",
+   "prob": 0.3218,
+   "odds": 3.25,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0459,
+   "grade": "no",
+   "added": "2026-12-17T06:03+00:00",
+   "status": "open",
+   "last_odds": 3.25
+  },
+  {
+   "id": "I2|2026-12-19|Vicenza|Sudtirol|market|1x2",
+   "match": "I2|2026-12-19|Vicenza|Sudtirol",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "I2",
+   "league_name": "Włochy · Serie B",
+   "date": "2026-12-19",
+   "time": "14:00",
+   "ko": "2026-12-19T14:00+00:00",
+   "home": "Vicenza",
+   "away": "Sudtirol",
+   "side": "2",
+   "prob": 0.3307,
+   "odds": 3.1,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0253,
+   "grade": "watch",
+   "added": "2026-12-17T06:03+00:00",
+   "status": "open",
+   "last_odds": 3.1
   }
  ],
  "summary": {
@@ -44351,7 +44447,7 @@
   "model_x": {
    "settled": 581,
    "won": 118,
-   "open": 38,
+   "open": 39,
    "profit": -50.9,
    "roi": -0.0876,
    "clv": 0.0336
@@ -44367,11 +44463,11 @@
   "market_x": {
    "settled": 649,
    "won": 137,
-   "open": 26,
+   "open": 29,
    "profit": -54.85,
    "roi": -0.0845,
    "clv": 0.0291
   }
  },
- "updated": "2026-12-16T21:11+00:00"
+ "updated": "2026-12-17T06:03+00:00"
 }
