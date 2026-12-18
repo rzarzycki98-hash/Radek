@@ -44263,8 +44263,12 @@
    "edge": 0.0898,
    "grade": "no",
    "added": "2026-12-16T09:13+00:00",
-   "status": "open",
-   "last_odds": 2.75
+   "status": "lost",
+   "last_odds": 2.75,
+   "score": "1:0",
+   "profit": -1.0,
+   "close_odds": 2.15,
+   "clv": 0.1326
   },
   {
    "id": "JPN|2026-12-16|Kashima Antlers|Machida|market|1x2",
@@ -44287,8 +44291,12 @@
    "edge": 0.0898,
    "grade": "no",
    "added": "2026-12-16T09:13+00:00",
-   "status": "open",
-   "last_odds": 2.75
+   "status": "lost",
+   "last_odds": 2.75,
+   "score": "1:0",
+   "profit": -1.0,
+   "close_odds": 2.15,
+   "clv": 0.1326
   },
   {
    "id": "T1|2026-12-21|Trabzonspor|Kocaelispor|model|1x2",
@@ -45021,12 +45029,12 @@
    "clv": -0.0207
   },
   "model_x": {
-   "settled": 581,
+   "settled": 582,
    "won": 118,
-   "open": 49,
-   "profit": -50.9,
-   "roi": -0.0876,
-   "clv": 0.0336
+   "open": 48,
+   "profit": -51.9,
+   "roi": -0.0892,
+   "clv": 0.0338
   },
   "market_ou": {
    "settled": 117,
@@ -45037,13 +45045,13 @@
    "clv": -0.0053
   },
   "market_x": {
-   "settled": 649,
+   "settled": 650,
    "won": 137,
-   "open": 40,
-   "profit": -54.85,
-   "roi": -0.0845,
-   "clv": 0.0291
+   "open": 39,
+   "profit": -55.85,
+   "roi": -0.0859,
+   "clv": 0.0293
   }
  },
- "updated": "2026-12-18T15:05+00:00"
+ "updated": "2026-12-18T20:35+00:00"
 }
