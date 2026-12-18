@@ -39604,7 +39604,7 @@
    "grade": "no",
    "added": "2026-12-06T01:45+00:00",
    "status": "open",
-   "last_odds": 7.0
+   "last_odds": 6.5
   },
   {
    "id": "I1|2026-12-07|Fiorentina|Cagliari|model|1x2",
@@ -40828,7 +40828,7 @@
    "grade": "few",
    "added": "2026-12-09T17:59+00:00",
    "status": "open",
-   "last_odds": 7.5
+   "last_odds": 7.0
   },
   {
    "id": "D1|2026-12-18|Bayern Munich|Werder Bremen|market|1x2",
@@ -40852,7 +40852,7 @@
    "grade": "few",
    "added": "2026-12-09T17:59+00:00",
    "status": "open",
-   "last_odds": 7.5
+   "last_odds": 7.0
   },
   {
    "id": "D1|2026-12-19|Leverkusen|Ein Frankfurt|model|1x2",
@@ -40980,7 +40980,7 @@
    "grade": "watch",
    "added": "2026-12-10T08:53+00:00",
    "status": "open",
-   "last_odds": 3.7
+   "last_odds": 3.5
   },
   {
    "id": "I1|2026-12-19|Roma|Juventus|market|1x2",
@@ -41004,7 +41004,7 @@
    "grade": "watch",
    "added": "2026-12-10T08:53+00:00",
    "status": "open",
-   "last_odds": 3.7
+   "last_odds": 3.5
   },
   {
    "id": "SP1|2026-12-19|Barcelona|Sociedad|model|1x2",
@@ -41028,7 +41028,7 @@
    "grade": "watch",
    "added": "2026-12-10T08:53+00:00",
    "status": "open",
-   "last_odds": 16.0
+   "last_odds": 17.0
   },
   {
    "id": "SP1|2026-12-19|Barcelona|Sociedad|market|1x2",
@@ -41052,7 +41052,7 @@
    "grade": "watch",
    "added": "2026-12-10T08:53+00:00",
    "status": "open",
-   "last_odds": 16.0
+   "last_odds": 17.0
   },
   {
    "id": "D1|2026-12-20|Union Berlin|Hoffenheim|model|1x2",
@@ -41172,7 +41172,7 @@
    "grade": "watch",
    "added": "2026-12-11T05:57+00:00",
    "status": "open",
-   "last_odds": 3.8
+   "last_odds": 3.9
   },
   {
    "id": "E0|2026-12-12|Fulham|Brentford|model|1x2",
@@ -42332,7 +42332,7 @@
    "grade": "no",
    "added": "2026-12-12T01:36+00:00",
    "status": "open",
-   "last_odds": 3.3
+   "last_odds": 3.15
   },
   {
    "id": "T1|2026-12-18|Amedspor|Goztep|market|1x2",
@@ -42356,7 +42356,7 @@
    "grade": "no",
    "added": "2026-12-12T01:36+00:00",
    "status": "open",
-   "last_odds": 3.3
+   "last_odds": 3.15
   },
   {
    "id": "G1|2026-12-12|Iraklis|Aris|market",
@@ -42828,7 +42828,7 @@
    "grade": "no",
    "added": "2026-12-13T08:41+00:00",
    "status": "open",
-   "last_odds": 7.0
+   "last_odds": 7.5
   },
   {
    "id": "E0|2026-12-19|Man City|Hull|market|1x2",
@@ -42852,7 +42852,7 @@
    "grade": "no",
    "added": "2026-12-13T08:41+00:00",
    "status": "open",
-   "last_odds": 12.5
+   "last_odds": 10.5
   },
   {
    "id": "E0|2026-12-26|Ipswich|Brentford|model|1x2",
@@ -43092,7 +43092,7 @@
    "grade": "watch",
    "added": "2026-12-13T08:41+00:00",
    "status": "open",
-   "last_odds": 5.3
+   "last_odds": 5.25
   },
   {
    "id": "F1|2026-12-13|Lyon|Marseille|model|1x2",
@@ -43344,7 +43344,7 @@
    "grade": "no",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 7.99
+   "last_odds": 7.77
   },
   {
    "id": "E0|2026-12-26|Hull|Liverpool|model|1x2",
@@ -43368,7 +43368,7 @@
    "grade": "no",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 5.64
+   "last_odds": 5.17
   },
   {
    "id": "E0|2026-12-27|Coventry|Chelsea|model|1x2",
@@ -43392,7 +43392,7 @@
    "grade": "no",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 4.01
+   "last_odds": 4.33
   },
   {
    "id": "E0|2026-12-27|Crystal Palace|Arsenal|model|1x2",
@@ -43416,7 +43416,7 @@
    "grade": "no",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 6.63
+   "last_odds": 6.69
   },
   {
    "id": "SP1|2027-01-02|Levante|Valencia|model|1x2",
@@ -43440,7 +43440,7 @@
    "grade": "watch",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 2.9
+   "last_odds": 2.65
   },
   {
    "id": "SP1|2027-01-02|Levante|Valencia|market|1x2",
@@ -43464,7 +43464,7 @@
    "grade": "watch",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 2.9
+   "last_odds": 2.65
   },
   {
    "id": "SP1|2027-01-02|Espanol|Barcelona|model|1x2",
@@ -43488,7 +43488,7 @@
    "grade": "watch",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 10.0
+   "last_odds": 8.5
   },
   {
    "id": "SP1|2027-01-02|Espanol|Barcelona|market|1x2",
@@ -43512,7 +43512,7 @@
    "grade": "watch",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 10.0
+   "last_odds": 8.5
   },
   {
    "id": "SP1|2027-01-03|Real Madrid|Getafe|model|1x2",
@@ -43536,7 +43536,7 @@
    "grade": "watch",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 21.0
+   "last_odds": 23.0
   },
   {
    "id": "SP1|2027-01-03|Real Madrid|Getafe|market|1x2",
@@ -43560,7 +43560,7 @@
    "grade": "watch",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 21.0
+   "last_odds": 23.0
   },
   {
    "id": "SP1|2027-01-03|Malaga|Elche|model|1x2",
@@ -43584,7 +43584,7 @@
    "grade": "watch",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 2.9
+   "last_odds": 2.7
   },
   {
    "id": "SP1|2027-01-03|Malaga|Elche|market|1x2",
@@ -43608,7 +43608,7 @@
    "grade": "watch",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 2.9
+   "last_odds": 2.7
   },
   {
    "id": "P1|2026-12-19|Alverca|Gil Vicente|market|1x2",
@@ -43816,7 +43816,7 @@
    "grade": "no",
    "added": "2026-12-15T19:38+00:00",
    "status": "open",
-   "last_odds": 3.6
+   "last_odds": 3.4
   },
   {
    "id": "E0|2026-12-26|Newcastle|Man City|model|1x2",
@@ -44433,6 +44433,78 @@
    "added": "2026-12-17T06:03+00:00",
    "status": "open",
    "last_odds": 3.1
+  },
+  {
+   "id": "SP1|2027-01-04|Betis|Alaves|model|1x2",
+   "match": "SP1|2027-01-04|Betis|Alaves",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "SP1",
+   "league_name": "Hiszpania · LaLiga",
+   "date": "2027-01-04",
+   "time": "20:00",
+   "ko": "2027-01-04T20:00+00:00",
+   "home": "Betis",
+   "away": "Alaves",
+   "side": "2",
+   "prob": 0.2106,
+   "odds": 5.1,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0741,
+   "grade": "watch",
+   "added": "2026-12-18T05:33+00:00",
+   "status": "open",
+   "last_odds": 5.1
+  },
+  {
+   "id": "SP1|2027-01-04|Betis|Alaves|market|1x2",
+   "match": "SP1|2027-01-04|Betis|Alaves",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "SP1",
+   "league_name": "Hiszpania · LaLiga",
+   "date": "2027-01-04",
+   "time": "20:00",
+   "ko": "2027-01-04T20:00+00:00",
+   "home": "Betis",
+   "away": "Alaves",
+   "side": "2",
+   "prob": 0.2106,
+   "odds": 5.1,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0741,
+   "grade": "watch",
+   "added": "2026-12-18T05:33+00:00",
+   "status": "open",
+   "last_odds": 5.1
+  },
+  {
+   "id": "N1|2026-12-20|PSV Eindhoven|Zwolle|market|1x2",
+   "match": "N1|2026-12-20|PSV Eindhoven|Zwolle",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "N1",
+   "league_name": "Holandia · Eredivisie",
+   "date": "2026-12-20",
+   "time": "19:00",
+   "ko": "2026-12-20T19:00+00:00",
+   "home": "PSV Eindhoven",
+   "away": "Zwolle",
+   "side": "2",
+   "prob": 0.0604,
+   "odds": 17.0,
+   "book": "William Hill",
+   "book_key": "williamhill",
+   "user_book": false,
+   "edge": 0.026,
+   "grade": "watch",
+   "added": "2026-12-18T05:33+00:00",
+   "status": "open",
+   "last_odds": 17.0
   }
  ],
  "summary": {
@@ -44447,7 +44519,7 @@
   "model_x": {
    "settled": 581,
    "won": 118,
-   "open": 39,
+   "open": 40,
    "profit": -50.9,
    "roi": -0.0876,
    "clv": 0.0336
@@ -44463,11 +44535,11 @@
   "market_x": {
    "settled": 649,
    "won": 137,
-   "open": 29,
+   "open": 31,
    "profit": -54.85,
    "roi": -0.0845,
    "clv": 0.0291
   }
  },
- "updated": "2026-12-17T06:03+00:00"
+ "updated": "2026-12-18T05:33+00:00"
 }
