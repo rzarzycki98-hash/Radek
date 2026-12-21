@@ -10,7 +10,7 @@ w `gole/HISTORIA.md`.
 
 **Historia wszystkich rozmów i ustaleń (od 14.10.2026), wczytywana automatycznie:** @gole/HISTORIA.md
 
-## Na czym skończyliśmy – 21.10.2026 (ostatni wpis: 14.12.2026)
+## Na czym skończyliśmy – 21.10.2026 (ostatni wpis: 21.12.2026)
 
 Sesja „naprawa błędów i skuteczność agenta” (szczegóły i liczby: `gole/HISTORIA.md`, 21.10). Stan przed zmianami:
 portfel £1001.60, 4 rozliczone zakłady (2 trafione), 4 otwarte, 7 z 8 zakładów na Under, „vs zamknięcie” −4.6%.
@@ -285,6 +285,23 @@ portfel £1001.60, 4 rozliczone zakłady (2 trafione), 4 otwarte, 7 z 8 zakład�
   Bez zmian w kodzie i zasadach. **Możliwa propozycja dla Radka, jeśli przestój potrwa (nic nie zmienione):** (a) zostawić –
   brak zakładów bez przewagi to poprawne zachowanie; (b) sprawdzić `/diagnoza`, czy w innych rynkach/ligach jest więcej
   okazji; (c) obniżyć próg przewagi z ręki (odradzane – progi zmienia nauka agenta).
+
+- **21.12 – poniedziałkowe sprawdzenie (rutyna):** 16 ostatnich aktualizacji GitHuba zielonych (nadal ok. 2–3 na dobę zamiast
+  6 – opóźnienia harmonogramu GitHuba), 0 błędów agenta, kod agenta bez zmian od 14.12 (testów nie puszczano; „Linia Goli –
+  testy” ostatni raz 21.10 – zielone). Portfel £1038.00 (+£38.00), rozliczone 58 (50% trafionych; piłka 44 i +£16.17, NBA 14
+  i +£21.83), otwartych 0. „Vs zamknięcie” −3.5% (piłka −3.8%, NBA 0.0%); gotowość: nie (dzień 65/90, zakłady 58/200).
+  Raport tygodnia 14–20.12 jest (3 rozliczone, 2 trafione, +£9.55, vs zamknięcie +10.7%; 3 nowe – wszystkie NBA Under; krytyk
+  zablokował 1). Over/Under piłka: 7 dni oceny 67/41, zakłady 0/0; 30 dni oceny 221/232, zakłady 0/20; NBA 30 dni zakłady 1/6.
+  Rozliczenia w porządku: każdy rozliczony zakład ma ocenę po meczu, 9 zakładów NBA bez „vs zamknięcie” (`bez_porownania`, tak
+  ma być), CLV: giełda Betfair 40, ostatni kurs 5, średnia 4; brak zakładów z ESPN i poprawek. football-data: najnowsze wyniki
+  13–16.12 (weekend 19–20.12 jeszcze nie opublikowany); `stale` B1, D1, G1, I1, N1, T1 – czekają tylko oceny, nie zakłady
+  (B1 1 ocena z ESPN). Zapytania o kursy: 195 (10 dni do końca miesiąca, OK); „Zdrowie”: 9 z 42 przebiegów z chwilowym problemem
+  `odds`, ostatni bez błędu. ClubElo nadal nie działa (timeout). Waga modelu (`w_ou`) 0 we wszystkich 11 ligach agenta.
+  **Do uwagi:** ostatni zakład piłkarski 30.11 – już 3 tygodnie bez zakładów w piłce (105 ocen najbliższych meczów, 0 zakładów);
+  całe obstawianie to teraz NBA. Nauka piłki nadal nic nie zmieniła (dziennik zmian: tylko start). Bez zmian w kodzie i zasadach.
+  **Propozycja dla Radka (do decyzji, nic nie zmienione):** (a) zostawić – brak zakładów bez przewagi to poprawne zachowanie
+  (marża bukmacherów ok. 7%, próg 3%); (b) `/diagnoza` – sprawdzić, czy przy samym rynku w innych ligach albo u innych
+  bukmacherów z over/under 2.5 jest więcej okazji; (c) obniżyć próg przewagi z ręki (odradzane – progi zmienia nauka agenta).
 
 **Do sprawdzenia w najbliższych dniach:**
 
