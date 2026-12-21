@@ -42877,7 +42877,7 @@
    "grade": "no",
    "added": "2026-12-13T08:41+00:00",
    "status": "open",
-   "last_odds": 4.0
+   "last_odds": 4.2
   },
   {
    "id": "E0|2026-12-26|Fulham|Brighton|model|1x2",
@@ -42901,7 +42901,7 @@
    "grade": "no",
    "added": "2026-12-13T08:41+00:00",
    "status": "open",
-   "last_odds": 3.5
+   "last_odds": 3.8
   },
   {
    "id": "D1|2026-12-13|Mainz|Freiburg|model",
@@ -43369,7 +43369,7 @@
    "grade": "no",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 5.21
+   "last_odds": 5.82
   },
   {
    "id": "E0|2026-12-27|Coventry|Chelsea|model|1x2",
@@ -43393,7 +43393,7 @@
    "grade": "no",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 4.33
+   "last_odds": 4.39
   },
   {
    "id": "E0|2026-12-27|Crystal Palace|Arsenal|model|1x2",
@@ -43417,7 +43417,7 @@
    "grade": "no",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 6.69
+   "last_odds": 6.59
   },
   {
    "id": "SP1|2027-01-02|Levante|Valencia|model|1x2",
@@ -43489,7 +43489,7 @@
    "grade": "watch",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 8.5
+   "last_odds": 9.0
   },
   {
    "id": "SP1|2027-01-02|Espanol|Barcelona|market|1x2",
@@ -43513,7 +43513,7 @@
    "grade": "watch",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 8.5
+   "last_odds": 9.0
   },
   {
    "id": "SP1|2027-01-03|Real Madrid|Getafe|model|1x2",
@@ -43585,7 +43585,7 @@
    "grade": "watch",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 2.7
+   "last_odds": 2.65
   },
   {
    "id": "SP1|2027-01-03|Malaga|Elche|market|1x2",
@@ -43609,7 +43609,7 @@
    "grade": "watch",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 2.7
+   "last_odds": 2.65
   },
   {
    "id": "P1|2026-12-19|Alverca|Gil Vicente|market|1x2",
@@ -43817,7 +43817,7 @@
    "grade": "no",
    "added": "2026-12-15T19:38+00:00",
    "status": "open",
-   "last_odds": 3.25
+   "last_odds": 3.2
   },
   {
    "id": "E0|2026-12-26|Newcastle|Man City|model|1x2",
@@ -43841,7 +43841,7 @@
    "grade": "no",
    "added": "2026-12-15T19:38+00:00",
    "status": "open",
-   "last_odds": 3.88
+   "last_odds": 3.92
   },
   {
    "id": "E2|2026-12-15|Doncaster|Oxford|model",
@@ -45402,13 +45402,253 @@
    "added": "2026-12-20T05:14+00:00",
    "status": "open",
    "last_odds": 5.17
+  },
+  {
+   "id": "E0|2026-12-27|Man United|Nott'm Forest|market|1x2",
+   "match": "E0|2026-12-27|Man United|Nott'm Forest",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "E0",
+   "league_name": "Anglia · Premier League",
+   "date": "2026-12-27",
+   "time": "16:30",
+   "ko": "2026-12-27T16:30+00:00",
+   "home": "Man United",
+   "away": "Nott'm Forest",
+   "side": "2",
+   "prob": 0.3013,
+   "odds": 3.4,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0244,
+   "grade": "no",
+   "added": "2026-12-21T05:51+00:00",
+   "status": "open",
+   "last_odds": 3.4
+  },
+  {
+   "id": "E0|2026-12-29|Hull|Leeds|model|1x2",
+   "match": "E0|2026-12-29|Hull|Leeds",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "E0",
+   "league_name": "Anglia · Premier League",
+   "date": "2026-12-29",
+   "time": "19:30",
+   "ko": "2026-12-29T19:30+00:00",
+   "home": "Hull",
+   "away": "Leeds",
+   "side": "1",
+   "prob": 0.2642,
+   "odds": 4.65,
+   "book": "Pinnacle",
+   "book_key": "pinnacle",
+   "user_book": false,
+   "edge": 0.2286,
+   "grade": "no",
+   "added": "2026-12-21T05:51+00:00",
+   "status": "open",
+   "last_odds": 4.65
+  },
+  {
+   "id": "E0|2026-12-29|Everton|Man City|model|1x2",
+   "match": "E0|2026-12-29|Everton|Man City",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "E0",
+   "league_name": "Anglia · Premier League",
+   "date": "2026-12-29",
+   "time": "20:15",
+   "ko": "2026-12-29T20:15+00:00",
+   "home": "Everton",
+   "away": "Man City",
+   "side": "1",
+   "prob": 0.2297,
+   "odds": 4.75,
+   "book": "William Hill",
+   "book_key": "williamhill",
+   "user_book": false,
+   "edge": 0.0913,
+   "grade": "no",
+   "added": "2026-12-21T05:51+00:00",
+   "status": "open",
+   "last_odds": 4.75
+  },
+  {
+   "id": "E0|2026-12-30|Fulham|Arsenal|model|1x2",
+   "match": "E0|2026-12-30|Fulham|Arsenal",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "E0",
+   "league_name": "Anglia · Premier League",
+   "date": "2026-12-30",
+   "time": "19:30",
+   "ko": "2026-12-30T19:30+00:00",
+   "home": "Fulham",
+   "away": "Arsenal",
+   "side": "1",
+   "prob": 0.1985,
+   "odds": 5.35,
+   "book": "Pinnacle",
+   "book_key": "pinnacle",
+   "user_book": false,
+   "edge": 0.0618,
+   "grade": "no",
+   "added": "2026-12-21T05:51+00:00",
+   "status": "open",
+   "last_odds": 5.35
+  },
+  {
+   "id": "E2|2026-12-26|Stevenage|Reading|model",
+   "match": "E2|2026-12-26|Stevenage|Reading",
+   "strategy": "model",
+   "mkt": "ou",
+   "league": "E2",
+   "league_name": "Anglia · League One",
+   "date": "2026-12-26",
+   "time": "15:00",
+   "ko": "2026-12-26T15:00+00:00",
+   "home": "Stevenage",
+   "away": "Reading",
+   "side": "Over",
+   "prob": 0.53,
+   "odds": 1.96,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0389,
+   "grade": "few",
+   "added": "2026-12-21T05:51+00:00",
+   "status": "open",
+   "last_odds": 1.96
+  },
+  {
+   "id": "E2|2026-12-26|Stevenage|Reading|market",
+   "match": "E2|2026-12-26|Stevenage|Reading",
+   "strategy": "market",
+   "mkt": "ou",
+   "league": "E2",
+   "league_name": "Anglia · League One",
+   "date": "2026-12-26",
+   "time": "15:00",
+   "ko": "2026-12-26T15:00+00:00",
+   "home": "Stevenage",
+   "away": "Reading",
+   "side": "Over",
+   "prob": 0.53,
+   "odds": 1.96,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0389,
+   "grade": "few",
+   "added": "2026-12-21T05:51+00:00",
+   "status": "open",
+   "last_odds": 1.96
+  },
+  {
+   "id": "P1|2026-12-21|Famalicao|Porto|model|1x2",
+   "match": "P1|2026-12-21|Famalicao|Porto",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "P1",
+   "league_name": "Portugalia · Liga Portugal",
+   "date": "2026-12-21",
+   "time": "20:45",
+   "ko": "2026-12-21T20:45+00:00",
+   "home": "Famalicao",
+   "away": "Porto",
+   "side": "1",
+   "prob": 0.1261,
+   "odds": 9.0,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.1353,
+   "grade": "no",
+   "added": "2026-12-21T05:51+00:00",
+   "status": "open",
+   "last_odds": 9.0
+  },
+  {
+   "id": "P1|2026-12-21|Famalicao|Porto|market|1x2",
+   "match": "P1|2026-12-21|Famalicao|Porto",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "P1",
+   "league_name": "Portugalia · Liga Portugal",
+   "date": "2026-12-21",
+   "time": "20:45",
+   "ko": "2026-12-21T20:45+00:00",
+   "home": "Famalicao",
+   "away": "Porto",
+   "side": "1",
+   "prob": 0.1211,
+   "odds": 9.0,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0896,
+   "grade": "no",
+   "added": "2026-12-21T05:51+00:00",
+   "status": "open",
+   "last_odds": 9.0
+  },
+  {
+   "id": "P1|2026-12-22|Sp Lisbon|Estoril|model|1x2",
+   "match": "P1|2026-12-22|Sp Lisbon|Estoril",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "P1",
+   "league_name": "Portugalia · Liga Portugal",
+   "date": "2026-12-22",
+   "time": "20:45",
+   "ko": "2026-12-22T20:45+00:00",
+   "home": "Sp Lisbon",
+   "away": "Estoril",
+   "side": "2",
+   "prob": 0.0747,
+   "odds": 15.0,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.1206,
+   "grade": "no",
+   "added": "2026-12-21T05:51+00:00",
+   "status": "open",
+   "last_odds": 15.0
+  },
+  {
+   "id": "P1|2026-12-22|Sp Lisbon|Estoril|market|1x2",
+   "match": "P1|2026-12-22|Sp Lisbon|Estoril",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "P1",
+   "league_name": "Portugalia · Liga Portugal",
+   "date": "2026-12-22",
+   "time": "20:45",
+   "ko": "2026-12-22T20:45+00:00",
+   "home": "Sp Lisbon",
+   "away": "Estoril",
+   "side": "2",
+   "prob": 0.0757,
+   "odds": 15.0,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.1361,
+   "grade": "no",
+   "added": "2026-12-21T05:51+00:00",
+   "status": "open",
+   "last_odds": 15.0
   }
  ],
  "summary": {
   "model_ou": {
    "settled": 160,
    "won": 70,
-   "open": 6,
+   "open": 7,
    "profit": -10.55,
    "roi": -0.0659,
    "clv": -0.0207
@@ -45416,7 +45656,7 @@
   "model_x": {
    "settled": 582,
    "won": 118,
-   "open": 53,
+   "open": 58,
    "profit": -51.9,
    "roi": -0.0892,
    "clv": 0.0338
@@ -45424,7 +45664,7 @@
   "market_ou": {
    "settled": 117,
    "won": 52,
-   "open": 6,
+   "open": 7,
    "profit": -10.05,
    "roi": -0.0859,
    "clv": -0.0053
@@ -45432,11 +45672,11 @@
   "market_x": {
    "settled": 650,
    "won": 137,
-   "open": 46,
+   "open": 49,
    "profit": -55.85,
    "roi": -0.0859,
    "clv": 0.0293
   }
  },
- "updated": "2026-12-20T05:14+00:00"
+ "updated": "2026-12-21T05:51+00:00"
 }
