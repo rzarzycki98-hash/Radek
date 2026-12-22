@@ -44277,8 +44277,11 @@
    "edge": 0.0332,
    "grade": null,
    "added": "2026-12-15T19:38+00:00",
-   "status": "open",
-   "last_odds": 2.04
+   "status": "won",
+   "last_odds": 2.04,
+   "score": "0:0",
+   "profit": 1.04,
+   "close_odds": 2.04
   },
   {
    "id": "JPN|2026-12-19|Mito|FC Tokyo|market",
@@ -44301,8 +44304,11 @@
    "edge": 0.02,
    "grade": null,
    "added": "2026-12-15T19:38+00:00",
-   "status": "open",
-   "last_odds": 2.04
+   "status": "won",
+   "last_odds": 2.04,
+   "score": "0:0",
+   "profit": 1.04,
+   "close_odds": 2.04
   },
   {
    "id": "JPN|2026-12-19|Kashima Antlers|Verdy|model|1x2",
@@ -44325,8 +44331,12 @@
    "edge": 0.107,
    "grade": "no",
    "added": "2026-12-15T19:38+00:00",
-   "status": "open",
-   "last_odds": 6.5
+   "status": "lost",
+   "last_odds": 6.5,
+   "score": "2:1",
+   "profit": -1.0,
+   "close_odds": 6.5,
+   "clv": 0.1629
   },
   {
    "id": "JPN|2026-12-19|Kashima Antlers|Verdy|market|1x2",
@@ -44349,8 +44359,12 @@
    "edge": 0.107,
    "grade": "no",
    "added": "2026-12-15T19:38+00:00",
-   "status": "open",
-   "last_odds": 6.5
+   "status": "lost",
+   "last_odds": 6.5,
+   "score": "2:1",
+   "profit": -1.0,
+   "close_odds": 6.5,
+   "clv": 0.1629
   },
   {
    "id": "JPN|2026-12-19|Vissel Kobe|Yokohama F. Marinos|market|1x2",
@@ -44373,8 +44387,12 @@
    "edge": 0.0247,
    "grade": "no",
    "added": "2026-12-15T19:38+00:00",
-   "status": "open",
-   "last_odds": 3.95
+   "status": "lost",
+   "last_odds": 3.95,
+   "score": "2:1",
+   "profit": -1.0,
+   "close_odds": 3.95,
+   "clv": 0.1839
   },
   {
    "id": "G1|2026-12-19|Volos NFC|Levadeiakos|market|1x2",
@@ -45257,8 +45275,12 @@
    "edge": 0.091,
    "grade": "few",
    "added": "2026-12-18T15:05+00:00",
-   "status": "open",
-   "last_odds": 5.0
+   "status": "lost",
+   "last_odds": 5.0,
+   "score": "4:1",
+   "profit": -1.0,
+   "close_odds": 4.5,
+   "clv": -0.0225
   },
   {
    "id": "ROU|2026-12-19|Petrolul|FC Voluntari|market|1x2",
@@ -45281,8 +45303,12 @@
    "edge": 0.091,
    "grade": "few",
    "added": "2026-12-18T15:05+00:00",
-   "status": "open",
-   "last_odds": 5.0
+   "status": "lost",
+   "last_odds": 5.0,
+   "score": "4:1",
+   "profit": -1.0,
+   "close_odds": 4.5,
+   "clv": -0.0225
   },
   {
    "id": "E0|2026-12-19|Liverpool|Tottenham|model|1x2",
@@ -46055,41 +46081,65 @@
    "added": "2026-12-22T02:12+00:00",
    "status": "open",
    "last_odds": 23.0
+  },
+  {
+   "id": "SC3|2026-12-23|Elgin|Forfar|model",
+   "match": "SC3|2026-12-23|Elgin|Forfar",
+   "strategy": "model",
+   "mkt": "ou",
+   "league": "SC3",
+   "league_name": "Szkocja · League Two",
+   "date": "2026-12-23",
+   "time": "19:45",
+   "ko": "2026-12-23T19:45+00:00",
+   "home": "Elgin",
+   "away": "Forfar",
+   "side": "Under",
+   "prob": 0.4639,
+   "odds": 2.25,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.0438,
+   "grade": "no",
+   "added": "2026-12-22T11:44+00:00",
+   "status": "open",
+   "last_odds": 2.25
   }
  ],
  "summary": {
   "model_ou": {
-   "settled": 164,
-   "won": 73,
+   "settled": 165,
+   "won": 74,
    "open": 3,
-   "profit": -8.51,
-   "roi": -0.0519,
-   "clv": -0.0193
+   "profit": -7.47,
+   "roi": -0.0453,
+   "clv": -0.0191
   },
   "model_x": {
-   "settled": 616,
+   "settled": 618,
    "won": 122,
-   "open": 26,
-   "profit": -69.35,
-   "roi": -0.1126,
-   "clv": 0.0328
+   "open": 24,
+   "profit": -71.35,
+   "roi": -0.1155,
+   "clv": 0.0329
   },
   "market_ou": {
-   "settled": 122,
-   "won": 56,
-   "open": 2,
-   "profit": -7.28,
-   "roi": -0.0597,
-   "clv": -0.004
+   "settled": 123,
+   "won": 57,
+   "open": 1,
+   "profit": -6.24,
+   "roi": -0.0507,
+   "clv": -0.0039
   },
   "market_x": {
-   "settled": 686,
+   "settled": 689,
    "won": 142,
-   "open": 14,
-   "profit": -72.9,
-   "roi": -0.1063,
-   "clv": 0.0285
+   "open": 11,
+   "profit": -75.9,
+   "roi": -0.1102,
+   "clv": 0.0289
   }
  },
- "updated": "2026-12-22T02:12+00:00"
+ "updated": "2026-12-22T11:44+00:00"
 }
