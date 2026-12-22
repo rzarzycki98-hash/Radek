@@ -45960,7 +45960,7 @@
    "grade": "no",
    "added": "2026-12-21T05:51+00:00",
    "status": "open",
-   "last_odds": 13.0
+   "last_odds": 14.0
   },
   {
    "id": "P1|2026-12-22|Sp Lisbon|Estoril|market|1x2",
@@ -45984,7 +45984,7 @@
    "grade": "no",
    "added": "2026-12-21T05:51+00:00",
    "status": "open",
-   "last_odds": 13.0
+   "last_odds": 14.0
   },
   {
    "id": "E0|2026-12-30|Coventry|Brentford|model|1x2",
@@ -46105,6 +46105,102 @@
    "added": "2026-12-22T11:44+00:00",
    "status": "open",
    "last_odds": 2.25
+  },
+  {
+   "id": "E2|2026-12-26|Burton|Sheffield Weds|market|1x2",
+   "match": "E2|2026-12-26|Burton|Sheffield Weds",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "E2",
+   "league_name": "Anglia · League One",
+   "date": "2026-12-26",
+   "time": "15:00",
+   "ko": "2026-12-26T15:00+00:00",
+   "home": "Burton",
+   "away": "Sheffield Weds",
+   "side": "1",
+   "prob": 0.2768,
+   "odds": 3.7,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0241,
+   "grade": "watch",
+   "added": "2026-12-22T19:26+00:00",
+   "status": "open",
+   "last_odds": 3.7
+  },
+  {
+   "id": "P1|2026-12-28|Maritimo|Sp Braga|model|1x2",
+   "match": "P1|2026-12-28|Maritimo|Sp Braga",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "P1",
+   "league_name": "Portugalia · Liga Portugal",
+   "date": "2026-12-28",
+   "time": "18:00",
+   "ko": "2026-12-28T18:00+00:00",
+   "home": "Maritimo",
+   "away": "Sp Braga",
+   "side": "1",
+   "prob": 0.1868,
+   "odds": 5.8,
+   "book": "William Hill",
+   "book_key": "williamhill",
+   "user_book": false,
+   "edge": 0.0834,
+   "grade": "no",
+   "added": "2026-12-22T19:26+00:00",
+   "status": "open",
+   "last_odds": 5.8
+  },
+  {
+   "id": "P1|2026-12-28|Maritimo|Sp Braga|market|1x2",
+   "match": "P1|2026-12-28|Maritimo|Sp Braga",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "P1",
+   "league_name": "Portugalia · Liga Portugal",
+   "date": "2026-12-28",
+   "time": "18:00",
+   "ko": "2026-12-28T18:00+00:00",
+   "home": "Maritimo",
+   "away": "Sp Braga",
+   "side": "1",
+   "prob": 0.1884,
+   "odds": 5.8,
+   "book": "William Hill",
+   "book_key": "williamhill",
+   "user_book": false,
+   "edge": 0.0927,
+   "grade": "no",
+   "added": "2026-12-22T19:26+00:00",
+   "status": "open",
+   "last_odds": 5.8
+  },
+  {
+   "id": "P1|2026-12-29|Casa Pia|Famalicao|market|1x2",
+   "match": "P1|2026-12-29|Casa Pia|Famalicao",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "P1",
+   "league_name": "Portugalia · Liga Portugal",
+   "date": "2026-12-29",
+   "time": "18:45",
+   "ko": "2026-12-29T18:45+00:00",
+   "home": "Casa Pia",
+   "away": "Famalicao",
+   "side": "1",
+   "prob": 0.3306,
+   "odds": 3.15,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0414,
+   "grade": "no",
+   "added": "2026-12-22T19:26+00:00",
+   "status": "open",
+   "last_odds": 3.15
   }
  ],
  "summary": {
@@ -46119,7 +46215,7 @@
   "model_x": {
    "settled": 618,
    "won": 122,
-   "open": 24,
+   "open": 25,
    "profit": -71.35,
    "roi": -0.1155,
    "clv": 0.0329
@@ -46135,11 +46231,11 @@
   "market_x": {
    "settled": 689,
    "won": 142,
-   "open": 11,
+   "open": 14,
    "profit": -75.9,
    "roi": -0.1102,
    "clv": 0.0289
   }
  },
- "updated": "2026-12-22T11:44+00:00"
+ "updated": "2026-12-22T19:26+00:00"
 }
