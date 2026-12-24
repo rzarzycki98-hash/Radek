@@ -42962,7 +42962,7 @@
    "grade": "no",
    "added": "2026-12-13T08:41+00:00",
    "status": "open",
-   "last_odds": 4.2
+   "last_odds": 4.4
   },
   {
    "id": "E0|2026-12-26|Fulham|Brighton|model|1x2",
@@ -42986,7 +42986,7 @@
    "grade": "no",
    "added": "2026-12-13T08:41+00:00",
    "status": "open",
-   "last_odds": 3.8
+   "last_odds": 3.9
   },
   {
    "id": "D1|2026-12-13|Mainz|Freiburg|model",
@@ -43486,7 +43486,7 @@
    "grade": "no",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 5.82
+   "last_odds": 5.8
   },
   {
    "id": "E0|2026-12-27|Coventry|Chelsea|model|1x2",
@@ -43510,7 +43510,7 @@
    "grade": "no",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 4.39
+   "last_odds": 4.74
   },
   {
    "id": "E0|2026-12-27|Crystal Palace|Arsenal|model|1x2",
@@ -43534,7 +43534,7 @@
    "grade": "no",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 6.59
+   "last_odds": 7.14
   },
   {
    "id": "SP1|2027-01-02|Levante|Valencia|model|1x2",
@@ -43974,7 +43974,7 @@
    "grade": "no",
    "added": "2026-12-15T19:38+00:00",
    "status": "open",
-   "last_odds": 3.92
+   "last_odds": 3.83
   },
   {
    "id": "E2|2026-12-15|Doncaster|Oxford|model",
@@ -45471,8 +45471,12 @@
    "edge": 0.0331,
    "grade": "watch",
    "added": "2026-12-19T05:24+00:00",
-   "status": "open",
-   "last_odds": 3.95
+   "status": "lost",
+   "last_odds": 3.95,
+   "score": "1:1",
+   "profit": -1.0,
+   "close_odds": 3.95,
+   "clv": -0.1705
   },
   {
    "id": "E0|2026-12-20|Nott'm Forest|Everton|market|1x2",
@@ -45524,7 +45528,7 @@
    "grade": "no",
    "added": "2026-12-20T05:14+00:00",
    "status": "open",
-   "last_odds": 10.0
+   "last_odds": 11.5
   },
   {
    "id": "SC0|2026-12-26|Celtic|Motherwell|market|1x2",
@@ -45548,7 +45552,7 @@
    "grade": "no",
    "added": "2026-12-20T05:14+00:00",
    "status": "open",
-   "last_odds": 10.0
+   "last_odds": 11.5
   },
   {
    "id": "SC0|2026-12-26|Kilmarnock|Rangers|model|1x2",
@@ -45572,7 +45576,7 @@
    "grade": "no",
    "added": "2026-12-20T05:14+00:00",
    "status": "open",
-   "last_odds": 6.5
+   "last_odds": 5.75
   },
   {
    "id": "SC0|2026-12-26|Kilmarnock|Rangers|market|1x2",
@@ -45596,7 +45600,7 @@
    "grade": "no",
    "added": "2026-12-20T05:14+00:00",
    "status": "open",
-   "last_odds": 6.5
+   "last_odds": 5.75
   },
   {
    "id": "SP1|2026-12-20|Celta|Ath Madrid|model",
@@ -45760,7 +45764,7 @@
    "grade": "no",
    "added": "2026-12-21T05:51+00:00",
    "status": "open",
-   "last_odds": 3.4
+   "last_odds": 3.3
   },
   {
    "id": "E0|2026-12-29|Hull|Leeds|model|1x2",
@@ -45784,7 +45788,7 @@
    "grade": "no",
    "added": "2026-12-21T05:51+00:00",
    "status": "open",
-   "last_odds": 4.65
+   "last_odds": 4.99
   },
   {
    "id": "E0|2026-12-29|Everton|Man City|model|1x2",
@@ -45808,7 +45812,7 @@
    "grade": "no",
    "added": "2026-12-21T05:51+00:00",
    "status": "open",
-   "last_odds": 4.75
+   "last_odds": 4.6
   },
   {
    "id": "E0|2026-12-30|Fulham|Arsenal|model|1x2",
@@ -45832,7 +45836,7 @@
    "grade": "no",
    "added": "2026-12-21T05:51+00:00",
    "status": "open",
-   "last_odds": 5.35
+   "last_odds": 5.57
   },
   {
    "id": "E2|2026-12-26|Stevenage|Reading|model",
@@ -45959,8 +45963,12 @@
    "edge": 0.1206,
    "grade": "no",
    "added": "2026-12-21T05:51+00:00",
-   "status": "open",
-   "last_odds": 14.0
+   "status": "lost",
+   "last_odds": 14.0,
+   "score": "3:1",
+   "profit": -1.0,
+   "close_odds": 14.0,
+   "clv": 0.2066
   },
   {
    "id": "P1|2026-12-22|Sp Lisbon|Estoril|market|1x2",
@@ -45983,8 +45991,12 @@
    "edge": 0.1361,
    "grade": "no",
    "added": "2026-12-21T05:51+00:00",
-   "status": "open",
-   "last_odds": 14.0
+   "status": "lost",
+   "last_odds": 14.0,
+   "score": "3:1",
+   "profit": -1.0,
+   "close_odds": 14.0,
+   "clv": 0.2066
   },
   {
    "id": "E0|2026-12-30|Coventry|Brentford|model|1x2",
@@ -46008,7 +46020,7 @@
    "grade": "no",
    "added": "2026-12-22T02:12+00:00",
    "status": "open",
-   "last_odds": 4.0
+   "last_odds": 3.9
   },
   {
    "id": "E0|2026-12-30|Aston Villa|Liverpool|model|1x2",
@@ -46032,7 +46044,7 @@
    "grade": "no",
    "added": "2026-12-22T02:12+00:00",
    "status": "open",
-   "last_odds": 2.75
+   "last_odds": 2.6
   },
   {
    "id": "P1|2026-12-28|Porto|Nacional|model|1x2",
@@ -46103,8 +46115,12 @@
    "edge": 0.0438,
    "grade": "no",
    "added": "2026-12-22T11:44+00:00",
-   "status": "open",
-   "last_odds": 2.25
+   "status": "lost",
+   "last_odds": 2.25,
+   "score": "0:4",
+   "profit": -1.0,
+   "close_odds": 2.35,
+   "clv": -0.089
   },
   {
    "id": "E2|2026-12-26|Burton|Sheffield Weds|market|1x2",
@@ -46128,7 +46144,7 @@
    "grade": "watch",
    "added": "2026-12-22T19:26+00:00",
    "status": "open",
-   "last_odds": 3.7
+   "last_odds": 3.4
   },
   {
    "id": "P1|2026-12-28|Maritimo|Sp Braga|model|1x2",
@@ -46201,24 +46217,192 @@
    "added": "2026-12-22T19:26+00:00",
    "status": "open",
    "last_odds": 3.15
+  },
+  {
+   "id": "SC0|2026-12-30|Rangers|Dundee|model|1x2",
+   "match": "SC0|2026-12-30|Rangers|Dundee",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "SC0",
+   "league_name": "Szkocja · Premiership",
+   "date": "2026-12-30",
+   "time": "19:45",
+   "ko": "2026-12-30T19:45+00:00",
+   "home": "Rangers",
+   "away": "Dundee",
+   "side": "2",
+   "prob": 0.066,
+   "odds": 17.0,
+   "book": "William Hill",
+   "book_key": "williamhill",
+   "user_book": false,
+   "edge": 0.1224,
+   "grade": "no",
+   "added": "2026-12-24T11:39+00:00",
+   "status": "open",
+   "last_odds": 17.0
+  },
+  {
+   "id": "SC0|2026-12-30|Rangers|Dundee|market|1x2",
+   "match": "SC0|2026-12-30|Rangers|Dundee",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "SC0",
+   "league_name": "Szkocja · Premiership",
+   "date": "2026-12-30",
+   "time": "19:45",
+   "ko": "2026-12-30T19:45+00:00",
+   "home": "Rangers",
+   "away": "Dundee",
+   "side": "2",
+   "prob": 0.0647,
+   "odds": 17.0,
+   "book": "William Hill",
+   "book_key": "williamhill",
+   "user_book": false,
+   "edge": 0.0998,
+   "grade": "no",
+   "added": "2026-12-24T11:39+00:00",
+   "status": "open",
+   "last_odds": 17.0
+  },
+  {
+   "id": "I2|2026-12-27|Modena|Palermo|model|1x2",
+   "match": "I2|2026-12-27|Modena|Palermo",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "I2",
+   "league_name": "Włochy · Serie B",
+   "date": "2026-12-27",
+   "time": "11:30",
+   "ko": "2026-12-27T11:30+00:00",
+   "home": "Modena",
+   "away": "Palermo",
+   "side": "X",
+   "prob": 0.306,
+   "odds": 3.45,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0556,
+   "grade": "watch",
+   "added": "2026-12-24T11:39+00:00",
+   "status": "open",
+   "last_odds": 3.45
+  },
+  {
+   "id": "I2|2026-12-27|Modena|Palermo|market|1x2",
+   "match": "I2|2026-12-27|Modena|Palermo",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "I2",
+   "league_name": "Włochy · Serie B",
+   "date": "2026-12-27",
+   "time": "11:30",
+   "ko": "2026-12-27T11:30+00:00",
+   "home": "Modena",
+   "away": "Palermo",
+   "side": "X",
+   "prob": 0.306,
+   "odds": 3.45,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0556,
+   "grade": "watch",
+   "added": "2026-12-24T11:39+00:00",
+   "status": "open",
+   "last_odds": 3.45
+  },
+  {
+   "id": "I2|2026-12-27|Cremonese|Ascoli|market|1x2",
+   "match": "I2|2026-12-27|Cremonese|Ascoli",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "I2",
+   "league_name": "Włochy · Serie B",
+   "date": "2026-12-27",
+   "time": "14:00",
+   "ko": "2026-12-27T14:00+00:00",
+   "home": "Cremonese",
+   "away": "Ascoli",
+   "side": "2",
+   "prob": 0.2804,
+   "odds": 3.65,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0235,
+   "grade": "watch",
+   "added": "2026-12-24T11:39+00:00",
+   "status": "open",
+   "last_odds": 3.65
+  },
+  {
+   "id": "I2|2026-12-27|Sudtirol|Carrarese|model|1x2",
+   "match": "I2|2026-12-27|Sudtirol|Carrarese",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "I2",
+   "league_name": "Włochy · Serie B",
+   "date": "2026-12-27",
+   "time": "14:00",
+   "ko": "2026-12-27T14:00+00:00",
+   "home": "Sudtirol",
+   "away": "Carrarese",
+   "side": "X",
+   "prob": 0.345,
+   "odds": 3.1,
+   "book": "Bet Victor",
+   "book_key": "betvictor",
+   "user_book": true,
+   "edge": 0.0695,
+   "grade": "watch",
+   "added": "2026-12-24T11:39+00:00",
+   "status": "open",
+   "last_odds": 3.1
+  },
+  {
+   "id": "I2|2026-12-27|Sudtirol|Carrarese|market|1x2",
+   "match": "I2|2026-12-27|Sudtirol|Carrarese",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "I2",
+   "league_name": "Włochy · Serie B",
+   "date": "2026-12-27",
+   "time": "14:00",
+   "ko": "2026-12-27T14:00+00:00",
+   "home": "Sudtirol",
+   "away": "Carrarese",
+   "side": "X",
+   "prob": 0.345,
+   "odds": 3.1,
+   "book": "Bet Victor",
+   "book_key": "betvictor",
+   "user_book": true,
+   "edge": 0.0695,
+   "grade": "watch",
+   "added": "2026-12-24T11:39+00:00",
+   "status": "open",
+   "last_odds": 3.1
   }
  ],
  "summary": {
   "model_ou": {
-   "settled": 165,
+   "settled": 166,
    "won": 74,
-   "open": 3,
-   "profit": -7.47,
-   "roi": -0.0453,
-   "clv": -0.0191
+   "open": 2,
+   "profit": -8.47,
+   "roi": -0.051,
+   "clv": -0.0196
   },
   "model_x": {
-   "settled": 618,
+   "settled": 619,
    "won": 122,
-   "open": 25,
-   "profit": -71.35,
-   "roi": -0.1155,
-   "clv": 0.0329
+   "open": 27,
+   "profit": -72.35,
+   "roi": -0.1169,
+   "clv": 0.0332
   },
   "market_ou": {
    "settled": 123,
@@ -46229,13 +46413,13 @@
    "clv": -0.0039
   },
   "market_x": {
-   "settled": 689,
+   "settled": 691,
    "won": 142,
-   "open": 14,
-   "profit": -75.9,
-   "roi": -0.1102,
-   "clv": 0.0289
+   "open": 16,
+   "profit": -77.9,
+   "roi": -0.1127,
+   "clv": 0.0288
   }
  },
- "updated": "2026-12-23T11:35+00:00"
+ "updated": "2026-12-24T11:39+00:00"
 }
