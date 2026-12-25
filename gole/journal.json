@@ -46552,7 +46552,31 @@
    "grade": "few",
    "added": "2026-12-25T00:20+00:00",
    "status": "open",
-   "last_odds": 8.0
+   "last_odds": 8.5
+  },
+  {
+   "id": "B1|2026-12-26|Club Brugge|Charleroi|model|1x2",
+   "match": "B1|2026-12-26|Club Brugge|Charleroi",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "B1",
+   "league_name": "Belgia · Pro League",
+   "date": "2026-12-26",
+   "time": "12:30",
+   "ko": "2026-12-26T12:30+00:00",
+   "home": "Club Brugge",
+   "away": "Charleroi",
+   "side": "2",
+   "prob": 0.1253,
+   "odds": 8.5,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0647,
+   "grade": "few",
+   "added": "2026-12-25T11:37+00:00",
+   "status": "open",
+   "last_odds": 8.5
   }
  ],
  "summary": {
@@ -46567,7 +46591,7 @@
   "model_x": {
    "settled": 619,
    "won": 122,
-   "open": 28,
+   "open": 29,
    "profit": -72.35,
    "roi": -0.1169,
    "clv": 0.0332
@@ -46589,5 +46613,5 @@
    "clv": 0.0288
   }
  },
- "updated": "2026-12-25T00:20+00:00"
+ "updated": "2026-12-25T11:37+00:00"
 }
