@@ -42962,7 +42962,7 @@
    "grade": "no",
    "added": "2026-12-13T08:41+00:00",
    "status": "open",
-   "last_odds": 4.4
+   "last_odds": 4.5
   },
   {
    "id": "E0|2026-12-26|Fulham|Brighton|model|1x2",
@@ -42986,7 +42986,7 @@
    "grade": "no",
    "added": "2026-12-13T08:41+00:00",
    "status": "open",
-   "last_odds": 3.9
+   "last_odds": 4.0
   },
   {
    "id": "D1|2026-12-13|Mainz|Freiburg|model",
@@ -43486,7 +43486,7 @@
    "grade": "no",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 5.8
+   "last_odds": 6.02
   },
   {
    "id": "E0|2026-12-27|Coventry|Chelsea|model|1x2",
@@ -43510,7 +43510,7 @@
    "grade": "no",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 4.74
+   "last_odds": 4.73
   },
   {
    "id": "E0|2026-12-27|Crystal Palace|Arsenal|model|1x2",
@@ -43534,7 +43534,7 @@
    "grade": "no",
    "added": "2026-12-14T03:50+00:00",
    "status": "open",
-   "last_odds": 7.14
+   "last_odds": 7.47
   },
   {
    "id": "SP1|2027-01-02|Levante|Valencia|model|1x2",
@@ -43974,7 +43974,7 @@
    "grade": "no",
    "added": "2026-12-15T19:38+00:00",
    "status": "open",
-   "last_odds": 3.83
+   "last_odds": 3.84
   },
   {
    "id": "E2|2026-12-15|Doncaster|Oxford|model",
@@ -45528,7 +45528,7 @@
    "grade": "no",
    "added": "2026-12-20T05:14+00:00",
    "status": "open",
-   "last_odds": 11.5
+   "last_odds": 12.5
   },
   {
    "id": "SC0|2026-12-26|Celtic|Motherwell|market|1x2",
@@ -45552,7 +45552,7 @@
    "grade": "no",
    "added": "2026-12-20T05:14+00:00",
    "status": "open",
-   "last_odds": 11.5
+   "last_odds": 12.5
   },
   {
    "id": "SC0|2026-12-26|Kilmarnock|Rangers|model|1x2",
@@ -45764,7 +45764,7 @@
    "grade": "no",
    "added": "2026-12-21T05:51+00:00",
    "status": "open",
-   "last_odds": 3.3
+   "last_odds": 3.35
   },
   {
    "id": "E0|2026-12-29|Hull|Leeds|model|1x2",
@@ -45788,7 +45788,7 @@
    "grade": "no",
    "added": "2026-12-21T05:51+00:00",
    "status": "open",
-   "last_odds": 4.99
+   "last_odds": 4.97
   },
   {
    "id": "E0|2026-12-29|Everton|Man City|model|1x2",
@@ -46529,6 +46529,30 @@
    "added": "2026-12-24T18:53+00:00",
    "status": "open",
    "last_odds": 3.4
+  },
+  {
+   "id": "B1|2026-12-26|Club Brugge|Charleroi|market|1x2",
+   "match": "B1|2026-12-26|Club Brugge|Charleroi",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "B1",
+   "league_name": "Belgia · Pro League",
+   "date": "2026-12-26",
+   "time": "12:30",
+   "ko": "2026-12-26T12:30+00:00",
+   "home": "Club Brugge",
+   "away": "Charleroi",
+   "side": "2",
+   "prob": 0.1279,
+   "odds": 8.0,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0235,
+   "grade": "few",
+   "added": "2026-12-25T00:20+00:00",
+   "status": "open",
+   "last_odds": 8.0
   }
  ],
  "summary": {
@@ -46559,11 +46583,11 @@
   "market_x": {
    "settled": 691,
    "won": 142,
-   "open": 18,
+   "open": 19,
    "profit": -77.9,
    "roi": -0.1127,
    "clv": 0.0288
   }
  },
- "updated": "2026-12-24T18:53+00:00"
+ "updated": "2026-12-25T00:20+00:00"
 }
