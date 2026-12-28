@@ -45792,7 +45792,7 @@
    "grade": "no",
    "added": "2026-12-21T05:51+00:00",
    "status": "open",
-   "last_odds": 4.63
+   "last_odds": 4.53
   },
   {
    "id": "E0|2026-12-29|Everton|Man City|model|1x2",
@@ -45840,7 +45840,7 @@
    "grade": "no",
    "added": "2026-12-21T05:51+00:00",
    "status": "open",
-   "last_odds": 6.67
+   "last_odds": 6.65
   },
   {
    "id": "E2|2026-12-26|Stevenage|Reading|model",
@@ -46072,7 +46072,7 @@
    "grade": "no",
    "added": "2026-12-22T02:12+00:00",
    "status": "open",
-   "last_odds": 25.0
+   "last_odds": 23.0
   },
   {
    "id": "P1|2026-12-28|Porto|Nacional|market|1x2",
@@ -46096,7 +46096,7 @@
    "grade": "no",
    "added": "2026-12-22T02:12+00:00",
    "status": "open",
-   "last_odds": 25.0
+   "last_odds": 23.0
   },
   {
    "id": "SC3|2026-12-23|Elgin|Forfar|model",
@@ -46220,7 +46220,7 @@
    "grade": "no",
    "added": "2026-12-22T19:26+00:00",
    "status": "open",
-   "last_odds": 3.1
+   "last_odds": 2.9
   },
   {
    "id": "SC0|2026-12-30|Rangers|Dundee|model|1x2",
@@ -46244,7 +46244,7 @@
    "grade": "no",
    "added": "2026-12-24T11:39+00:00",
    "status": "open",
-   "last_odds": 15.0
+   "last_odds": 17.0
   },
   {
    "id": "SC0|2026-12-30|Rangers|Dundee|market|1x2",
@@ -46268,7 +46268,7 @@
    "grade": "no",
    "added": "2026-12-24T11:39+00:00",
    "status": "open",
-   "last_odds": 15.0
+   "last_odds": 17.0
   },
   {
    "id": "I2|2026-12-27|Modena|Palermo|model|1x2",
@@ -46916,7 +46916,7 @@
    "grade": "no",
    "added": "2026-12-27T05:56+00:00",
    "status": "open",
-   "last_odds": 3.5
+   "last_odds": 3.55
   },
   {
    "id": "I2|2026-12-27|Sampdoria|Verona|model|1x2",
@@ -47060,7 +47060,7 @@
    "grade": "no",
    "added": "2026-12-27T15:25+00:00",
    "status": "open",
-   "last_odds": 4.35
+   "last_odds": 4.0
   },
   {
    "id": "E1|2027-01-01|Southampton|Cardiff|market|1x2",
@@ -47084,7 +47084,7 @@
    "grade": "no",
    "added": "2026-12-27T15:25+00:00",
    "status": "open",
-   "last_odds": 4.35
+   "last_odds": 4.0
   },
   {
    "id": "E1|2027-01-01|Middlesbrough|Preston|model|1x2",
@@ -47372,7 +47372,7 @@
    "grade": "no",
    "added": "2026-12-28T06:52+00:00",
    "status": "open",
-   "last_odds": 5.11
+   "last_odds": 5.1
   },
   {
    "id": "E0|2027-01-02|Brighton|Man United|model|1x2",
@@ -47396,7 +47396,7 @@
    "grade": "no",
    "added": "2026-12-28T06:52+00:00",
    "status": "open",
-   "last_odds": 5.0
+   "last_odds": 4.6
   },
   {
    "id": "E0|2027-01-02|Brighton|Man United|market|1x2",
@@ -47420,7 +47420,7 @@
    "grade": "no",
    "added": "2026-12-28T06:52+00:00",
    "status": "open",
-   "last_odds": 5.0
+   "last_odds": 4.6
   },
   {
    "id": "E0|2027-01-02|Arsenal|Ipswich|model|1x2",
@@ -47444,7 +47444,7 @@
    "grade": "no",
    "added": "2026-12-28T06:52+00:00",
    "status": "open",
-   "last_odds": 16.0
+   "last_odds": 15.0
   },
   {
    "id": "E0|2027-01-02|Arsenal|Ipswich|market|1x2",
@@ -47468,7 +47468,7 @@
    "grade": "no",
    "added": "2026-12-28T06:52+00:00",
    "status": "open",
-   "last_odds": 16.0
+   "last_odds": 15.0
   },
   {
    "id": "E0|2027-01-02|Brentford|Crystal Palace|model|1x2",
@@ -47564,7 +47564,7 @@
    "grade": "no",
    "added": "2026-12-28T06:52+00:00",
    "status": "open",
-   "last_odds": 3.97
+   "last_odds": 3.96
   },
   {
    "id": "E3|2026-12-29|Colchester|Crawley Town|model",
@@ -47661,13 +47661,157 @@
    "added": "2026-12-28T06:52+00:00",
    "status": "open",
    "last_odds": 6.25
+  },
+  {
+   "id": "E0|2026-12-30|Ipswich|Chelsea|market|1x2",
+   "match": "E0|2026-12-30|Ipswich|Chelsea",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "E0",
+   "league_name": "Anglia · Premier League",
+   "date": "2026-12-30",
+   "time": "20:15",
+   "ko": "2026-12-30T20:15+00:00",
+   "home": "Ipswich",
+   "away": "Chelsea",
+   "side": "1",
+   "prob": 0.1893,
+   "odds": 5.5,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0413,
+   "grade": "no",
+   "added": "2026-12-28T19:11+00:00",
+   "status": "open",
+   "last_odds": 5.5
+  },
+  {
+   "id": "E0|2027-01-02|Brentford|Crystal Palace|market|1x2",
+   "match": "E0|2027-01-02|Brentford|Crystal Palace",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "E0",
+   "league_name": "Anglia · Premier League",
+   "date": "2027-01-02",
+   "time": "15:00",
+   "ko": "2027-01-02T15:00+00:00",
+   "home": "Brentford",
+   "away": "Crystal Palace",
+   "side": "2",
+   "prob": 0.2005,
+   "odds": 5.2,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0424,
+   "grade": "no",
+   "added": "2026-12-28T19:11+00:00",
+   "status": "open",
+   "last_odds": 5.2
+  },
+  {
+   "id": "E0|2027-01-03|Man City|Tottenham|market|1x2",
+   "match": "E0|2027-01-03|Man City|Tottenham",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "E0",
+   "league_name": "Anglia · Premier League",
+   "date": "2027-01-03",
+   "time": "16:30",
+   "ko": "2027-01-03T16:30+00:00",
+   "home": "Man City",
+   "away": "Tottenham",
+   "side": "2",
+   "prob": 0.203,
+   "odds": 5.1,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0355,
+   "grade": "no",
+   "added": "2026-12-28T19:11+00:00",
+   "status": "open",
+   "last_odds": 5.1
+  },
+  {
+   "id": "E1|2026-12-29|Watford|Wolves|model|1x2",
+   "match": "E1|2026-12-29|Watford|Wolves",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "E1",
+   "league_name": "Anglia · Championship",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "ko": "2026-12-29T19:45+00:00",
+   "home": "Watford",
+   "away": "Wolves",
+   "side": "1",
+   "prob": 0.1776,
+   "odds": 5.8,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0301,
+   "grade": "no",
+   "added": "2026-12-28T19:11+00:00",
+   "status": "open",
+   "last_odds": 5.8
+  },
+  {
+   "id": "E1|2026-12-29|Watford|Wolves|market|1x2",
+   "match": "E1|2026-12-29|Watford|Wolves",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "E1",
+   "league_name": "Anglia · Championship",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "ko": "2026-12-29T19:45+00:00",
+   "home": "Watford",
+   "away": "Wolves",
+   "side": "1",
+   "prob": 0.1776,
+   "odds": 5.8,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0301,
+   "grade": "no",
+   "added": "2026-12-28T19:11+00:00",
+   "status": "open",
+   "last_odds": 5.8
+  },
+  {
+   "id": "P1|2026-12-28|Porto|Nacional|model",
+   "match": "P1|2026-12-28|Porto|Nacional",
+   "strategy": "model",
+   "mkt": "ou",
+   "league": "P1",
+   "league_name": "Portugalia · Liga Portugal",
+   "date": "2026-12-28",
+   "time": "20:45",
+   "ko": "2026-12-28T20:45+00:00",
+   "home": "Porto",
+   "away": "Nacional",
+   "side": "Under",
+   "prob": 0.322,
+   "odds": 3.4,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.0949,
+   "grade": "few",
+   "added": "2026-12-28T19:11+00:00",
+   "status": "open",
+   "last_odds": 3.4
   }
  ],
  "summary": {
   "model_ou": {
    "settled": 166,
    "won": 74,
-   "open": 6,
+   "open": 7,
    "profit": -8.47,
    "roi": -0.051,
    "clv": -0.0196
@@ -47675,7 +47819,7 @@
   "model_x": {
    "settled": 619,
    "won": 122,
-   "open": 45,
+   "open": 46,
    "profit": -72.35,
    "roi": -0.1169,
    "clv": 0.0332
@@ -47691,11 +47835,11 @@
   "market_x": {
    "settled": 691,
    "won": 142,
-   "open": 36,
+   "open": 40,
    "profit": -77.9,
    "roi": -0.1127,
    "clv": 0.0288
   }
  },
- "updated": "2026-12-28T06:52+00:00"
+ "updated": "2026-12-28T19:11+00:00"
 }
