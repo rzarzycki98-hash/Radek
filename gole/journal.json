@@ -47092,7 +47092,7 @@
    "grade": "no",
    "added": "2026-12-27T05:56+00:00",
    "status": "open",
-   "last_odds": 3.65
+   "last_odds": 3.75
   },
   {
    "id": "I2|2026-12-27|Sampdoria|Verona|model|1x2",
@@ -47248,7 +47248,7 @@
    "grade": "no",
    "added": "2026-12-27T15:25+00:00",
    "status": "open",
-   "last_odds": 3.55
+   "last_odds": 3.05
   },
   {
    "id": "E1|2027-01-01|Southampton|Cardiff|market|1x2",
@@ -47272,7 +47272,7 @@
    "grade": "no",
    "added": "2026-12-27T15:25+00:00",
    "status": "open",
-   "last_odds": 3.55
+   "last_odds": 3.05
   },
   {
    "id": "E1|2027-01-01|Middlesbrough|Preston|model|1x2",
@@ -47296,7 +47296,7 @@
    "grade": "no",
    "added": "2026-12-27T15:25+00:00",
    "status": "open",
-   "last_odds": 10.5
+   "last_odds": 9.5
   },
   {
    "id": "E1|2027-01-01|Middlesbrough|Preston|market|1x2",
@@ -47320,7 +47320,7 @@
    "grade": "no",
    "added": "2026-12-27T15:25+00:00",
    "status": "open",
-   "last_odds": 10.5
+   "last_odds": 9.5
   },
   {
    "id": "E3|2026-12-29|Walsall|Chesterfield|market",
@@ -47592,7 +47592,7 @@
    "grade": "no",
    "added": "2026-12-28T06:52+00:00",
    "status": "open",
-   "last_odds": 4.6
+   "last_odds": 4.4
   },
   {
    "id": "E0|2027-01-02|Brighton|Man United|market|1x2",
@@ -47616,7 +47616,7 @@
    "grade": "no",
    "added": "2026-12-28T06:52+00:00",
    "status": "open",
-   "last_odds": 4.6
+   "last_odds": 4.4
   },
   {
    "id": "E0|2027-01-02|Arsenal|Ipswich|model|1x2",
@@ -47760,7 +47760,7 @@
    "grade": "no",
    "added": "2026-12-28T06:52+00:00",
    "status": "open",
-   "last_odds": 3.96
+   "last_odds": 4.23
   },
   {
    "id": "E3|2026-12-29|Colchester|Crawley Town|model",
@@ -47928,7 +47928,7 @@
    "grade": "no",
    "added": "2026-12-28T19:11+00:00",
    "status": "open",
-   "last_odds": 5.1
+   "last_odds": 4.75
   },
   {
    "id": "E1|2026-12-29|Watford|Wolves|model|1x2",
@@ -48556,7 +48556,7 @@
    "grade": "no",
    "added": "2026-12-30T06:45+00:00",
    "status": "open",
-   "last_odds": 5.1
+   "last_odds": 4.75
   },
   {
    "id": "E1|2027-01-01|Wrexham|Bolton|model|1x2",
@@ -48580,7 +48580,7 @@
    "grade": "no",
    "added": "2026-12-30T06:45+00:00",
    "status": "open",
-   "last_odds": 4.25
+   "last_odds": 4.0
   },
   {
    "id": "E1|2027-01-01|Wrexham|Bolton|market|1x2",
@@ -48604,7 +48604,7 @@
    "grade": "no",
    "added": "2026-12-30T06:45+00:00",
    "status": "open",
-   "last_odds": 4.25
+   "last_odds": 4.0
   },
   {
    "id": "E1|2027-01-01|Bristol City|West Ham|model|1x2",
@@ -48652,7 +48652,7 @@
    "grade": "no",
    "added": "2026-12-30T06:45+00:00",
    "status": "open",
-   "last_odds": 3.1
+   "last_odds": 2.8
   },
   {
    "id": "E1|2027-01-01|Watford|QPR|market|1x2",
@@ -48676,7 +48676,7 @@
    "grade": "no",
    "added": "2026-12-30T06:45+00:00",
    "status": "open",
-   "last_odds": 3.1
+   "last_odds": 2.8
   },
   {
    "id": "SC0|2026-12-30|Hibernian|St Mirren|model|1x2",
@@ -48833,5 +48833,5 @@
    "clv": 0.0281
   }
  },
- "updated": "2026-12-30T16:15+00:00"
+ "updated": "2026-12-30T22:14+00:00"
 }
