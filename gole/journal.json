@@ -48749,6 +48749,54 @@
    "added": "2026-12-30T06:45+00:00",
    "status": "open",
    "last_odds": 9.0
+  },
+  {
+   "id": "E3|2027-01-01|Colchester|Rotherham|model|1x2",
+   "match": "E3|2027-01-01|Colchester|Rotherham",
+   "strategy": "model",
+   "mkt": "x",
+   "league": "E3",
+   "league_name": "Anglia · League Two",
+   "date": "2027-01-01",
+   "time": "15:00",
+   "ko": "2027-01-01T15:00+00:00",
+   "home": "Colchester",
+   "away": "Rotherham",
+   "side": "X",
+   "prob": 0.3047,
+   "odds": 3.5,
+   "book": "Ladbrokes",
+   "book_key": "ladbrokes_uk",
+   "user_book": true,
+   "edge": 0.0666,
+   "grade": "no",
+   "added": "2026-12-30T16:15+00:00",
+   "status": "open",
+   "last_odds": 3.5
+  },
+  {
+   "id": "E3|2027-01-01|Colchester|Rotherham|market|1x2",
+   "match": "E3|2027-01-01|Colchester|Rotherham",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "E3",
+   "league_name": "Anglia · League Two",
+   "date": "2027-01-01",
+   "time": "15:00",
+   "ko": "2027-01-01T15:00+00:00",
+   "home": "Colchester",
+   "away": "Rotherham",
+   "side": "X",
+   "prob": 0.3047,
+   "odds": 3.5,
+   "book": "Ladbrokes",
+   "book_key": "ladbrokes_uk",
+   "user_book": true,
+   "edge": 0.0666,
+   "grade": "no",
+   "added": "2026-12-30T16:15+00:00",
+   "status": "open",
+   "last_odds": 3.5
   }
  ],
  "summary": {
@@ -48763,7 +48811,7 @@
   "model_x": {
    "settled": 638,
    "won": 125,
-   "open": 36,
+   "open": 37,
    "profit": -75.8,
    "roi": -0.1188,
    "clv": 0.0315
@@ -48779,11 +48827,11 @@
   "market_x": {
    "settled": 711,
    "won": 144,
-   "open": 30,
+   "open": 31,
    "profit": -86.95,
    "roi": -0.1223,
    "clv": 0.0281
   }
  },
- "updated": "2026-12-30T06:45+00:00"
+ "updated": "2026-12-30T16:15+00:00"
 }
