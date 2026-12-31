@@ -47392,7 +47392,7 @@
    "grade": "no",
    "added": "2026-12-27T15:25+00:00",
    "status": "open",
-   "last_odds": 2.07
+   "last_odds": 1.93
   },
   {
    "id": "E3|2027-01-01|Accrington|Shrewsbury|market|1x2",
@@ -47416,7 +47416,7 @@
    "grade": "no",
    "added": "2026-12-27T15:25+00:00",
    "status": "open",
-   "last_odds": 2.07
+   "last_odds": 1.93
   },
   {
    "id": "E3|2027-01-01|Newport County|Barnet|model|1x2",
@@ -48772,7 +48772,7 @@
    "grade": "no",
    "added": "2026-12-30T16:15+00:00",
    "status": "open",
-   "last_odds": 3.5
+   "last_odds": 3.4
   },
   {
    "id": "E3|2027-01-01|Colchester|Rotherham|market|1x2",
@@ -48796,7 +48796,7 @@
    "grade": "no",
    "added": "2026-12-30T16:15+00:00",
    "status": "open",
-   "last_odds": 3.5
+   "last_odds": 3.4
   }
  ],
  "summary": {
@@ -48833,5 +48833,5 @@
    "clv": 0.0281
   }
  },
- "updated": "2026-12-30T22:14+00:00"
+ "updated": "2026-12-31T06:42+00:00"
 }
