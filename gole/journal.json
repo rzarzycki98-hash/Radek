@@ -47124,7 +47124,7 @@
    "grade": "no",
    "added": "2026-12-27T05:56+00:00",
    "status": "open",
-   "last_odds": 3.75
+   "last_odds": 3.7
   },
   {
    "id": "I2|2026-12-27|Sampdoria|Verona|model|1x2",
@@ -47696,7 +47696,7 @@
    "grade": "no",
    "added": "2026-12-28T06:52+00:00",
    "status": "open",
-   "last_odds": 16.0
+   "last_odds": 17.0
   },
   {
    "id": "E0|2027-01-02|Arsenal|Ipswich|market|1x2",
@@ -47720,7 +47720,7 @@
    "grade": "no",
    "added": "2026-12-28T06:52+00:00",
    "status": "open",
-   "last_odds": 16.0
+   "last_odds": 17.0
   },
   {
    "id": "E0|2027-01-02|Brentford|Crystal Palace|model|1x2",
@@ -47744,7 +47744,7 @@
    "grade": "no",
    "added": "2026-12-28T06:52+00:00",
    "status": "open",
-   "last_odds": 5.1
+   "last_odds": 5.4
   },
   {
    "id": "E0|2027-01-02|Liverpool|Coventry|model|1x2",
@@ -47768,7 +47768,7 @@
    "grade": "no",
    "added": "2026-12-28T06:52+00:00",
    "status": "open",
-   "last_odds": 10.5
+   "last_odds": 11.5
   },
   {
    "id": "E0|2027-01-02|Nott'm Forest|Fulham|model|1x2",
@@ -47816,7 +47816,7 @@
    "grade": "no",
    "added": "2026-12-28T06:52+00:00",
    "status": "open",
-   "last_odds": 4.27
+   "last_odds": 4.31
   },
   {
    "id": "E3|2026-12-29|Colchester|Crawley Town|model",
@@ -47972,7 +47972,7 @@
    "grade": "no",
    "added": "2026-12-28T19:11+00:00",
    "status": "open",
-   "last_odds": 5.1
+   "last_odds": 5.4
   },
   {
    "id": "E0|2027-01-03|Man City|Tottenham|market|1x2",
@@ -48692,7 +48692,7 @@
    "grade": "no",
    "added": "2026-12-30T06:45+00:00",
    "status": "open",
-   "last_odds": 10.5
+   "last_odds": 11.5
   },
   {
    "id": "E0|2027-01-03|Man City|Tottenham|model|1x2",
@@ -49445,6 +49445,54 @@
    "added": "2027-01-01T01:26+00:00",
    "status": "open",
    "last_odds": 5.5
+  },
+  {
+   "id": "E0|2027-01-06|Leeds|Man City|market|1x2",
+   "match": "E0|2027-01-06|Leeds|Man City",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "E0",
+   "league_name": "Anglia · Premier League",
+   "date": "2027-01-06",
+   "time": "20:15",
+   "ko": "2027-01-06T20:15+00:00",
+   "home": "Leeds",
+   "away": "Man City",
+   "side": "1",
+   "prob": 0.295,
+   "odds": 3.5,
+   "book": "Grosvenor",
+   "book_key": "grosvenor",
+   "user_book": false,
+   "edge": 0.0324,
+   "grade": "off",
+   "added": "2027-01-01T12:55+00:00",
+   "status": "open",
+   "last_odds": 3.5
+  },
+  {
+   "id": "I1|2027-01-02|Roma|Frosinone|market|1x2",
+   "match": "I1|2027-01-02|Roma|Frosinone",
+   "strategy": "market",
+   "mkt": "x",
+   "league": "I1",
+   "league_name": "Włochy · Serie A",
+   "date": "2027-01-02",
+   "time": "17:00",
+   "ko": "2027-01-02T17:00+00:00",
+   "home": "Roma",
+   "away": "Frosinone",
+   "side": "2",
+   "prob": 0.1708,
+   "odds": 6.0,
+   "book": "Bet365",
+   "book_key": "B365",
+   "user_book": false,
+   "edge": 0.0246,
+   "grade": "watch",
+   "added": "2027-01-01T12:55+00:00",
+   "status": "open",
+   "last_odds": 6.0
   }
  ],
  "summary": {
@@ -49475,11 +49523,11 @@
   "market_x": {
    "settled": 723,
    "won": 145,
-   "open": 28,
+   "open": 30,
    "profit": -96.65,
    "roi": -0.1337,
    "clv": 0.028
   }
  },
- "updated": "2027-01-01T01:26+00:00"
+ "updated": "2027-01-01T12:55+00:00"
 }
